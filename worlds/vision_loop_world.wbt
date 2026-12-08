@@ -68,7 +68,7 @@ Solid {
   name "stop_sign"
 }
 Solid {
-  translation -0.25 0.72 0.045
+  translation -0.35 0.56 0.035
   children [
     Shape {
       appearance PBRAppearance {
@@ -79,6 +79,11 @@ Solid {
         }
         roughness 1
         metalness 0
+        emissiveColorMap ImageTexture {
+          url [
+            "textures/right.png"
+          ]
+        }
       }
       geometry Box {
         size 0.005 0.08 0.06

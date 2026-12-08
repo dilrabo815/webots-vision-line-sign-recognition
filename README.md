@@ -86,11 +86,27 @@ The collector uses known synthetic red/blue/green board colours for labels and c
 | 20261208_182536 | 0 | 0 | 0 | 0 | 0 |
 | 20261208_182854 | 0 | 0 | 0 | 0 | 0 |
 | 20261208_184244 | 0 | 0 | 0 | 0 | 0 |
-| **Total** | **31** | **15** | **0** | **31** | **77** |
+| 20261208_193348 | 0 | 0 | 0 | 0 | 0 |
+| 20261208_193913 | 30 | 23 | 2 | 30 | 85 |
+| 20261208_194251 | 0 | 0 | 0 | 0 | 0 |
+| 20261208_194317 | 0 | 0 | 0 | 0 | 0 |
+| 20261208_194504 | 0 | 0 | 0 | 0 | 0 |
+| 20261208_194516 | 0 | 0 | 0 | 0 | 0 |
+| 20261208_194634 | 0 | 14 | 0 | 14 | 28 |
+| 20261208_195014 | 31 | 14 | 22 | 31 | 98 |
+| **Total** | **92** | **66** | **24** | **106** | **288** |
 
-All 77 PNGs decode successfully, occupy 113,127 bytes total, and have no byte-identical duplicates. See [integrity/dimension details](results/dataset/audit.json) and [visual review](docs/DATASET_REVIEW.md). There are 13 empty class folders, retained with `.gitkeep` markers so Git preserves the session structure. Dataset images are committed directly at the path above; a normal clone retrieves all of them. No Git LFS or separate download is required. This is far below [GitHub's ordinary file-size limits](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github).
+All **288 PNGs decode successfully**, occupying **453,486 bytes**. Four byte-identical background groups contain 15 files (11 copies beyond one per group), including matches across sessions. See [integrity/dimension/duplicate details](results/dataset/audit.json), [per-image manifest](results/dataset/manifest.json) and [visual review](docs/DATASET_REVIEW.md). All 35 empty class folders retain `.gitkeep` markers. Dataset images are committed directly; a normal clone retrieves every image without Git LFS or a separate download.
 
-**The right class is absent and only one session contains images; this is not a complete four-class training dataset.** Collect right examples, more sessions, views, distances, lighting and hard backgrounds. Split future training/validation/test data by session to prevent near-duplicate leakage; the present single populated session cannot provide independent session-held-out evaluation. Do not create a random frame split. Do not mirror left/right without swapping their labels. Save class order and preprocessing with the eventual model.
+All four labels now have captures, but class balance, view/lighting diversity and crop quality remain limited. The two earlier right-labeled images need review. Split by session to prevent adjacent-frame leakage, then audit duplicate/near-duplicate overlap across sessions as well; recurring deterministic scenes and repeated background crops can still leak between session-held-out partitions. No random frame-level split was created. Do not mirror left/right without swapping labels. Save class order and preprocessing with the eventual model.
+
+### Right-sign visibility and brightness fix
+
+The saved `worlds/vision_loop_world.wbt` now places `right_sign` at **`-0.35 0.56 0.035`** (previously `-0.25 0.72 0.045`). Position adjustment made the board fully visible, according to the user's investigation, but the collector initially still produced zero right crops. Screenshot pixels were reported around HSV V=48, below the collector's V≥70 green-mask threshold. That screenshot brightness is diagnostic evidence, **not a direct measurement from the original camera buffer**, and was not independently remeasured during this update.
+
+The saved right-board PBRAppearance now uses `textures/right.png` for both `baseColorMap` and `emissiveColorMap`. **`emissiveIntensity` is omitted in the saved text and inherits R2025a's default of 1**; no explicit line was invented or added. The default was checked against the installed node definition and [upstream R2025a definition](https://raw.githubusercontent.com/cyberbotics/webots/R2025a/resources/nodes/PBRAppearance.wrl). `right.png`, all other textures, `collect_signs.py` and both active controller files match the previous commit byte-for-byte. Thus the arrow artwork and collector HSV thresholds are preserved.
+
+The user confirmed collection worked after the fix. The latest session `20261208_195014` contains stop 31, left 14, right 22 and background 31 (98 images). Across all local sessions there are 24 right-labeled crops: 22 clear arrows in the latest session, plus two questionable earlier crops in `20261208_193913`; the precise material state during each older session is not recorded. This update adds 211 images in total and preserves all prior images. Emissive appearance is a **simulation setup choice**; recognition under other lighting still requires evaluation. No new CNN training, deployment or accuracy result is claimed.
 
 ## Junction trials
 
@@ -128,7 +144,7 @@ Run these in a suitable Python environment. Analysis uses the exact original fil
 - [x] Circular track, sign textures, colour-assisted capture and original recordings.
 - [x] Keyboard stop/resume manually verified, with recorded hold evidence.
 - [x] Separate keyboard-selected left/right encoder manoeuvres recorded through DONE.
-- [ ] Complete/balance and review the dataset, especially right signs and independent sessions.
+- [ ] Balance and review the expanded dataset, including two ambiguous early right crops; collect independent lighting/viewpoint conditions.
 - [ ] Train and evaluate a CNN; package class order, preprocessing and model.
 - [ ] Integrate confirmed CNN predictions with behaviour requests and encounter debouncing.
 - [ ] Combine course/controllers and implement automatic junction handling.

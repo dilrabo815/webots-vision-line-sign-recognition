@@ -4,7 +4,11 @@ The camera line follower and separate encoder junction trials are implemented; C
 
 ## Dataset and review
 
-Original images: `controllers/vision_controller/sign_dataset/`. A normal repository clone includes all 77 PNGs directly: stop 31, left 15, right 0, background 31. Session `20261208_175755` is the only populated session; three later sessions are empty. Read [dataset review](DATASET_REVIEW.md) and inspect the contact sheets before training. Preserve the images and original labels. Collect right signs, additional independent sessions, varied distances/views/lighting, and hard negatives. Inspect small/oblique stop crops and dark/side-view left crops. Colours currently assist labels and crop proposals; no trained classifier exists.
+Original images: `controllers/vision_controller/sign_dataset/`. A normal clone includes all **288 PNGs** directly: **stop 92, left 66, right 24, background 106**. Four of 12 sessions contain images; the other eight are empty. Latest session `20261208_195014` has 31 stop, 14 left, 22 right and 31 background. Preserve all prior sessions and labels. Read [dataset review](DATASET_REVIEW.md), [per-image manifest](../results/dataset/manifest.json) and the contact sheets before training.
+
+The latest 22 right crops show readable arrows. Review the two older right crops `20261208_193913/right/00000.png` and `00001.png`, which lack a readable directional arrow. Four exact background duplicate groups cross sessions, and many sign views are visually repetitive. No images have been deleted or relabeled. Collect more independent viewpoints/lighting, balanced classes and hard negatives. Session-level splitting remains required, with an additional overlap audit across sessions; repeated simulated scenes can leak across nominal session boundaries.
+
+The saved loop world moves the right sign to `-0.35 0.56 0.035` and uses `textures/right.png` in its emissive map, retaining the original artwork. Saved `emissiveIntensity` is omitted and uses the R2025a default 1. Collector and control code/thresholds are unchanged. Reported screenshot V≈48 versus the collector V≥70 threshold was diagnostic, not a direct original camera-buffer measurement. The user confirmed capture after the fix, and new images are present on disk; no fresh agent-run simulation was performed. See [README fix details](../README.md#right-sign-visibility-and-brightness-fix). Emissive appearance does not establish performance under other lighting. CNN training/evaluation and autonomous integration remain pending.
 
 ## CNN work
 
