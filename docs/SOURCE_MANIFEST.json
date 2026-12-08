@@ -616,5 +616,41 @@
     "source": "worlds/textures/right.png",
     "bytes": 2409,
     "sha256": "17f885edf1898e764cfc2b14331cd97adfd05576fb4ac80f8237f96c8eba2885"
+  },
+  {
+    "path": "worlds/.junction_test.jpg",
+    "source": "worlds/.junction_test.jpg",
+    "bytes": 9428,
+    "sha256": "384f69a7518db7c9e3ef543ec8af6645a409efa01964a66168f825f4240e2a13"
+  },
+  {
+    "path": "worlds/.vision_loop_world.jpg",
+    "source": "worlds/.vision_loop_world.jpg",
+    "bytes": 13106,
+    "sha256": "9bee6d87100b356c98ed86fcccde0a4cbf9e9b784e2821b9fac385b32866fc2f"
+  },
+  {
+    "path": "worlds/.vision_loop_world.wbproj",
+    "source": "worlds/.vision_loop_world.wbproj",
+    "bytes": 860,
+    "sha256": "f1dbe968c8c17e05c9480b23cc12f59d42970358663bc5e220eecadd2f6382ba"
+  },
+  {
+    "path": "worlds/.vision_sign_project.wbproj",
+    "source": "worlds/.vision_sign_project.wbproj",
+    "bytes": 1424,
+    "sha256": "a24e31d30ef2d6d66ff20ce5033af770ec3b92ad76736ff1278bd3f30c722e65"
+  },
+  {
+    "path": "worlds/.vision_sign_world.jpg",
+    "source": "worlds/.vision_sign_world.jpg",
+    "bytes": 9966,
+    "sha256": "20d9c04b7d45b3e3f2807e197226dcd1e402d440e6cb3cbced2689a579c5d6a8"
+  },
+  {
+    "path": "worlds/.vision_sign_world.wbproj",
+    "source": "worlds/.vision_sign_world.wbproj",
+    "bytes": 792,
+    "sha256": "17ead17bca12e984b12b1abc2ca55367377b83630cfb84c42a9c8c5d15ea3c0c"
   }
 ]

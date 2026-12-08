@@ -31,7 +31,7 @@ results/metrics.json     Recomputed measurements
 docs/                    Results, handoff, validation, original-file hash manifest
 ```
 
-The originals remain in the source Webots project. Only the two relevant controller folders, three relevant worlds and their three textures were copied. Unrelated labs, caches, Finder metadata and local GUI layout/preview files are excluded. Older controllers were relocated to `backups/vision_controller/` without modifying their contents; no source behaviour, gains, geometry, signs, or images were changed. No licence has been added: permission to license team/third-party material has not been established. Preserve upstream notices and obtain permission before redistribution under a new licence.
+The originals remain in the source Webots project. Only the two relevant controller folders, three relevant worlds and their three textures were copied. All available project-specific Webots GUI settings and world previews are included, including hidden `.wbproj` and `.jpg` files. Unrelated labs, caches and Finder metadata are excluded. Older controllers were relocated to `backups/vision_controller/` without modifying their contents; no source behaviour, gains, geometry, signs, or images were changed. No licence has been added: permission to license team/third-party material has not been established. Preserve upstream notices and obtain permission before redistribution under a new licence.
 
 ## Worlds and saved poses
 

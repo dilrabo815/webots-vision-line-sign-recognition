@@ -2,9 +2,9 @@
 
 ## Project preservation and scope
 
-No applicable AGENTS.md was found at the source project or its ancestor directories. The source Webots folder has no project Git repository or remote; the only nested repository belongs to an unrelated maze-generator lab and was excluded. A separate clean copy was created. All 103 included original files match SHA-256 hashes in [SOURCE_MANIFEST.json](SOURCE_MANIFEST.json), which records their original relative locations. No controller behaviour, gains, geometry, saved starting poses, sign positions, data labels or image contents were changed. Two older controllers were moved into the documented backups folder only. Source files and unrelated parent-folder labs were not altered.
+No applicable AGENTS.md was found at the source project or its ancestor directories. The source Webots folder has no project Git repository or remote; the only nested repository belongs to an unrelated maze-generator lab and was excluded. A separate clean copy was created. All 109 included original files match SHA-256 hashes in [SOURCE_MANIFEST.json](SOURCE_MANIFEST.json), which records their original relative locations. No controller behaviour, gains, geometry, saved starting poses, sign positions, data labels or image contents were changed. Two older controllers were moved into the documented backups folder only. Source files and unrelated parent-folder labs were not altered.
 
-Packaging adds documentation, dependency lists, analysis/audit/validation scripts, derived plots/JSON and `.gitkeep` markers in 13 empty dataset class directories. Finder metadata, Python caches, GUI layout settings/previews, virtual environments and unrelated labs are excluded. No licence was chosen for team or third-party material.
+Packaging adds documentation, dependency lists, analysis/audit/validation scripts, derived plots/JSON and `.gitkeep` markers in 13 empty dataset class directories. Finder metadata, Python caches, virtual environments and unrelated labs are excluded. No licence was chosen for team or third-party material.
 
 ## Checks executed now
 
@@ -26,3 +26,7 @@ Webots R2025a is installed, confirmed by app metadata. Attempting its executable
 ## Known gaps
 
 `vision_loop_signs.wbt` does not exist (the actual loop world already has three boards). The right-junction original JSON is absent. Right dataset images are absent, with only one populated session. CNN training/classification, automatic junction detection/handling, combined course/controller, autonomous sign-triggered responses, independent lap completion evidence and final report/demo remain unfinished.
+
+## Complete project-file inclusion
+
+A second source-to-repository audit included all six available project-specific hidden Webots settings/previews: `.junction_test.jpg`, `.vision_loop_world.jpg`, `.vision_loop_world.wbproj`, `.vision_sign_project.wbproj`, `.vision_sign_world.jpg` and `.vision_sign_world.wbproj`, under `worlds/`. All actual project controllers, source modules, backups, world files, textures, recordings and dataset images are represented by byte-preserved files in the manifest. Missing expected filenames described above are absent from the source itself, not omitted uploads.
