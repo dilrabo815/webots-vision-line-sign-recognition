@@ -64,8 +64,8 @@ for p in sorted((ROOT/'controllers/junction_controller/logs').glob('*.csv')):
   assert s['events']==events and s['selected_turn']==m['selected_turn'] and s['final_state']=='DONE'
  metrics[p.stem]=m
  t=[float(r['time_s'])-t0 for r in active]
- axes[0].plot(t,[float(r['turn_angle_deg']) for r in active],label=m['selected_turn'])
- axes[1].step(t,[['APPROACH','ALIGN','TURN','EXIT','DONE'].index(r['state']) for r in active],where='post',label=m['selected_turn'])
+ axes[0].plot(t,[float(r['turn_angle_deg']) for r in active],label=m['selected_turn']+' '+p.stem.split('_')[2])
+ axes[1].step(t,[['APPROACH','ALIGN','TURN','EXIT','DONE'].index(r['state']) for r in active],where='post',label=m['selected_turn']+' '+p.stem.split('_')[2])
 axes[0].set(ylabel='Encoder turn estimate (degrees)',title='Junction trials: start through first DONE only');axes[0].legend()
 axes[1].set(xlabel='Elapsed simulation time from APPROACH (s)',yticks=range(5),yticklabels=['APPROACH','ALIGN','TURN','EXIT','DONE']);axes[1].legend()
 fig.tight_layout();fig.savefig(OUT/'plots/junction_progression.png',dpi=160);plt.close(fig)

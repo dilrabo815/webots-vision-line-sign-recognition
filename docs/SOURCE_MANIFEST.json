@@ -652,5 +652,17 @@
     "source": "worlds/.vision_sign_world.wbproj",
     "bytes": 792,
     "sha256": "17ead17bca12e984b12b1abc2ca55367377b83630cfb84c42a9c8c5d15ea3c0c"
+  },
+  {
+    "path": "controllers/junction_controller/logs/junction_20261208_193155_753337.csv",
+    "source": "controllers/junction_controller/logs/junction_20261208_193155_753337.csv",
+    "bytes": 122799,
+    "sha256": "870857b1ae11da62848bf34ec8abe0a2d4ec31c5334712926af07a63f36ef644"
+  },
+  {
+    "path": "controllers/junction_controller/logs/junction_20261208_193155_753337.json",
+    "source": "controllers/junction_controller/logs/junction_20261208_193155_753337.json",
+    "bytes": 657,
+    "sha256": "a3477f5844c671a8ce0d1dde58922dcd2128e8f54245a055bdbc1dc0fa9c9fc8"
   }
 ]

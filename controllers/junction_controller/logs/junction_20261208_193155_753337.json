@@ -1,0 +1,30 @@
+{
+  "selected_turn": "right",
+  "final_state": "DONE",
+  "encoder_turn_deg": -89.26241711372747,
+  "approach_distance_m": 0.5991120000000001,
+  "exit_distance_m": 0.2505092000000002,
+  "events": [
+    {
+      "time_s": 2.592,
+      "state": "APPROACH"
+    },
+    {
+      "time_s": 16.608,
+      "state": "ALIGN"
+    },
+    {
+      "time_s": 23.52,
+      "state": "TURN"
+    },
+    {
+      "time_s": 26.272000000000002,
+      "state": "EXIT"
+    },
+    {
+      "time_s": 34.624,
+      "state": "DONE"
+    }
+  ],
+  "note": "Calibrated T-junction manoeuvre test. No CNN or visual junction detector. Encoder estimates assume no slip; verify branch visually."
+}

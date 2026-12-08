@@ -107,6 +107,8 @@ The controller uses camera PD on approach and on exit after clearing the first 0
 
 MAE decreased 49.7565% and population error variance decreased 7.4734%. Both Kp and Kd changed, so the improvement cannot be attributed solely to the derivative term. Speed is estimated from commanded wheel velocities, not measured displacement; tracking errors are image pixels, not metres. Zero line-missing samples alone does not prove lap completion.
 
+A repeat right-turn trial now includes both [CSV](controllers/junction_controller/logs/junction_20261208_193155_753337.csv) and [controller-generated JSON](controllers/junction_controller/logs/junction_20261208_193155_753337.json), with matching DONE results. The earlier 19:01 trial still has no original JSON.
+
 Right and left trials both reached APPROACH → ALIGN → TURN → EXIT → DONE. Encoder turn estimates are -89.262417° and +89.262417°, respectively; approach distance is 0.599112 m and exit distance 0.2505092 m, with zero missing-line samples in approach/exit. These are encoder estimates, not external ground truth.
 
 See [full evidence and raw-log links](docs/TEST_RESULTS.md), [tracking plot](results/plots/tracking_error.png), [MAE/variance plot](results/plots/error_comparison.png), and [junction progression](results/plots/junction_progression.png).

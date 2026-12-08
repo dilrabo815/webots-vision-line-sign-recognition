@@ -106,5 +106,38 @@
     "total_csv_rows": 1142,
     "rows_after_first_done": 95,
     "matching_json_available": true
+  },
+  "junction_20261208_193155_753337": {
+    "selected_turn": "right",
+    "encoder_turn_deg": -89.26241711372747,
+    "approach_distance_m": 0.5991120000000001,
+    "exit_distance_m": 0.2505092000000002,
+    "events": [
+      {
+        "time_s": 2.592,
+        "state": "APPROACH"
+      },
+      {
+        "time_s": 16.608,
+        "state": "ALIGN"
+      },
+      {
+        "time_s": 23.52,
+        "state": "TURN"
+      },
+      {
+        "time_s": 26.272000000000002,
+        "state": "EXIT"
+      },
+      {
+        "time_s": 34.624,
+        "state": "DONE"
+      }
+    ],
+    "active_duration_s": 32.032000000000004,
+    "approach_exit_missing_samples": 0,
+    "total_csv_rows": 1170,
+    "rows_after_first_done": 88,
+    "matching_json_available": true
   }
 }

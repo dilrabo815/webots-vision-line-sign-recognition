@@ -53,3 +53,9 @@ Angles and distances are encoder estimates assuming wheel radius 0.02 m, axle le
 Run `python scripts/analyze.py` from an environment with `requirements-analysis.txt` installed. It reads the exact original files above, checks summary metrics/gains/counts, time intervals and speed calculations, verifies stop hold/resume commands and available junction summary values/events, then writes [metrics JSON](../results/metrics.json) and the plots. The missing original right-turn summary is explicitly reported rather than manufactured. Earlier `pid_*.csv` logs are preserved as exploratory history and are not used for the controlled comparison.
 
 Static checks and dataset inspection are described in [VALIDATION.md](VALIDATION.md). Full autonomous integration, CNN evaluation and independent lap verification remain pending.
+
+## Repeat right-turn trial — 2026-12-08, 19:31 session
+
+The user reran the right turn and exited cleanly. Both original controller-generated files are now included: [CSV](../controllers/junction_controller/logs/junction_20261208_193155_753337.csv) and [JSON](../controllers/junction_controller/logs/junction_20261208_193155_753337.json). This adds a complete right-turn recording pair; it does not fabricate or replace the absent JSON from the earlier 19:01 trial.
+
+CSV and JSON agree: selected direction `right`, final state `DONE`, encoder turn -89.26241711372747°, approach distance 0.5991120000000001 m and exit distance 0.2505092000000002 m. Zero line-missing samples occur in APPROACH/EXIT. State times are APPROACH 2.592 s, ALIGN 16.608 s, TURN 23.52 s, EXIT 26.272 s and DONE 34.624 s; active duration through first DONE is 32.032 simulated seconds. As before, measurements are encoder estimates, and direction comes from keyboard input. Packaging validated the supplied logs; no fresh agent-run simulation is claimed.
