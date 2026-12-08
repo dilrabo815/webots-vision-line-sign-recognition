@@ -1,0 +1,620 @@
+[
+  {
+    "path": "worlds/vision_sign_world.wbt",
+    "source": "worlds/vision_sign_world.wbt",
+    "bytes": 1292,
+    "sha256": "03ad1544daaaf7ac3e409d7a5e68096e94b06abba2504c67a548aec7faa0f1db"
+  },
+  {
+    "path": "worlds/vision_loop_world.wbt",
+    "source": "worlds/vision_loop_world.wbt",
+    "bytes": 11669,
+    "sha256": "a50b18b52aaa7a9bcf8db41dc0a3e7cf3c9eed33f26d867e4857805f7efa96ff"
+  },
+  {
+    "path": "worlds/junction_test.wbt",
+    "source": "worlds/junction_test.wbt",
+    "bytes": 2629,
+    "sha256": "202826c8e57343d69c9635365c6735e494847137d9fe9930122bbc3f19bfec7c"
+  },
+  {
+    "path": "backups/vision_controller/vision_controller_old.py",
+    "source": "controllers/vision_controller/vision_controller_old.py",
+    "bytes": 10240,
+    "sha256": "17fe479fa1b558e3c46542c73eb642deab0686a1525b01056968aed5c3638172"
+  },
+  {
+    "path": "backups/vision_controller/vision_controller_backup.py",
+    "source": "controllers/vision_controller/vision_controller_backup.py",
+    "bytes": 7631,
+    "sha256": "22c1e541ff539136f50d8019783a1626752da6578da0b8276a80d8d6570b9c74"
+  },
+  {
+    "path": "controllers/vision_controller/collect_signs.py",
+    "source": "controllers/vision_controller/collect_signs.py",
+    "bytes": 5653,
+    "sha256": "3beab1dfae92fef13d6dc1413875c2dd9c80dffd3f6f4ae24939ba3959acefee"
+  },
+  {
+    "path": "controllers/vision_controller/vision_controller.py",
+    "source": "controllers/vision_controller/vision_controller.py",
+    "bytes": 12388,
+    "sha256": "0d9212bb2faff7520abafeb7ae8efd8a07074fadde09fda846a2c360a6da15c8"
+  },
+  {
+    "path": "controllers/junction_controller/junction_controller.py",
+    "source": "controllers/junction_controller/junction_controller.py",
+    "bytes": 9314,
+    "sha256": "543f669eb2d9fb7ecf8cbee75ac4964a7acb83b6d1d2efeb3d8b6ad13673b87d"
+  },
+  {
+    "path": "controllers/junction_controller/logs/junction_20261208_190103_602424.csv",
+    "source": "controllers/junction_controller/logs/junction_20261208_190103_602424.csv",
+    "bytes": 170527,
+    "sha256": "18154403758562ea19abc2465048b7106bb51e3916e86a19f00d28c2faa09df0"
+  },
+  {
+    "path": "controllers/junction_controller/logs/junction_20261208_190303_334700.json",
+    "source": "controllers/junction_controller/logs/junction_20261208_190303_334700.json",
+    "bytes": 656,
+    "sha256": "a64d90cbd866a48dfd558787a76d0acdfcbdfb8e2c66d18297472776f7c99258"
+  },
+  {
+    "path": "controllers/junction_controller/logs/junction_20261208_190303_334700.csv",
+    "source": "controllers/junction_controller/logs/junction_20261208_190303_334700.csv",
+    "bytes": 120032,
+    "sha256": "89277f6469e64a63e2c3b76795c74bb8bd6acc95a00bea71b4971684daa43428"
+  },
+  {
+    "path": "controllers/vision_controller/logs/working_pd_20261208_184247_069562.json",
+    "source": "controllers/vision_controller/logs/working_pd_20261208_184247_069562.json",
+    "bytes": 1007,
+    "sha256": "a3e2398a41edd13ef64fb9c0112b224a5b8a765b1789aca368347330d10a32b6"
+  },
+  {
+    "path": "controllers/vision_controller/logs/baseline_20261208_182542_065861.csv",
+    "source": "controllers/vision_controller/logs/baseline_20261208_182542_065861.csv",
+    "bytes": 710951,
+    "sha256": "1e4b2f04ea62615d140ca601c6e1646ef345275d4eed93776f1925c901fd8559"
+  },
+  {
+    "path": "controllers/vision_controller/logs/pid_Kp2.0_Ki0.0_Kd0.1_20261208_172640.csv",
+    "source": "controllers/vision_controller/logs/pid_Kp2.0_Ki0.0_Kd0.1_20261208_172640.csv",
+    "bytes": 58730,
+    "sha256": "c1a0565fae5197332942b245f1126a8ec8776e2a3bd3292c6c3ff8aa1452b6d0"
+  },
+  {
+    "path": "controllers/vision_controller/logs/pid_Kp2.0_Ki0.0_Kd0.1_20261208_165539.csv",
+    "source": "controllers/vision_controller/logs/pid_Kp2.0_Ki0.0_Kd0.1_20261208_165539.csv",
+    "bytes": 384658,
+    "sha256": "bf95bc19fb8dc8904d4d24d87cc79bd20099f44648379f47634ff6d6801a4aca"
+  },
+  {
+    "path": "controllers/vision_controller/logs/working_pd_20261208_182857_122371.json",
+    "source": "controllers/vision_controller/logs/working_pd_20261208_182857_122371.json",
+    "bytes": 832,
+    "sha256": "cc88d1b3afc460e8508958a95eafb21a9f7cbf7e62e638349caa89ed430c204d"
+  },
+  {
+    "path": "controllers/vision_controller/logs/pid_Kp2.0_Ki0.0_Kd0.1_20261208_175758.csv",
+    "source": "controllers/vision_controller/logs/pid_Kp2.0_Ki0.0_Kd0.1_20261208_175758.csv",
+    "bytes": 387976,
+    "sha256": "66fa6e068a05bebe3326cde1c1a118cd1b018c192575feb45ab759fa0b3876b3"
+  },
+  {
+    "path": "controllers/vision_controller/logs/pid_Kp2.0_Ki0.0_Kd0.1_20261208_175028.csv",
+    "source": "controllers/vision_controller/logs/pid_Kp2.0_Ki0.0_Kd0.1_20261208_175028.csv",
+    "bytes": 21613,
+    "sha256": "e9ecad10680eaefc3aa90fcfc83b0246e3c2d7378019f30c0314962da3e62d19"
+  },
+  {
+    "path": "controllers/vision_controller/logs/baseline_20261208_182542_065861.json",
+    "source": "controllers/vision_controller/logs/baseline_20261208_182542_065861.json",
+    "bytes": 829,
+    "sha256": "2f1b07879330e2c373ac7f2a24b739c14d3242cf9e8f59514fb4c31fc3b956ff"
+  },
+  {
+    "path": "controllers/vision_controller/logs/working_pd_20261208_182857_122371.csv",
+    "source": "controllers/vision_controller/logs/working_pd_20261208_182857_122371.csv",
+    "bytes": 723726,
+    "sha256": "6afebf192ab89592aae2b2c50f477da2984065d0c43aeb6359ea4182ab53b03d"
+  },
+  {
+    "path": "controllers/vision_controller/logs/pid_Kp2.0_Ki0.0_Kd0.1_20261208_171453.csv",
+    "source": "controllers/vision_controller/logs/pid_Kp2.0_Ki0.0_Kd0.1_20261208_171453.csv",
+    "bytes": 704124,
+    "sha256": "a4151ec280fe4f45b9a5f9002f2f488aa9e9ff6cb2ff15e369bbd3b03f9b299f"
+  },
+  {
+    "path": "controllers/vision_controller/logs/working_pd_20261208_184247_069562.csv",
+    "source": "controllers/vision_controller/logs/working_pd_20261208_184247_069562.csv",
+    "bytes": 109210,
+    "sha256": "707c67a45f7781a634a11bfd6834b1ada097b20ec683d7a915786c61d908bd85"
+  },
+  {
+    "path": "controllers/vision_controller/logs/pid_Kp2.0_Ki0.0_Kd0.1_20261208_172714.csv",
+    "source": "controllers/vision_controller/logs/pid_Kp2.0_Ki0.0_Kd0.1_20261208_172714.csv",
+    "bytes": 10400,
+    "sha256": "9823ad5fa96faf139129a451b2ff594441deba11ed5a6fc7ec5dc707e90b59bc"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/background/00025.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/background/00025.png",
+    "bytes": 407,
+    "sha256": "06b544045858028a8ba864d0d9fa8a1d4a3d7f9266bdf650ed5623db8fca040f"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/background/00019.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/background/00019.png",
+    "bytes": 334,
+    "sha256": "dc421d69cb6101d3045eb3e58338bde5a7631ac4241487d5a005ac5ba4804de9"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/background/00018.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/background/00018.png",
+    "bytes": 868,
+    "sha256": "178d4c12ad799201513b5e28de82432bca4e7757cf965a7e3c97d712fd722013"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/background/00024.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/background/00024.png",
+    "bytes": 447,
+    "sha256": "28dc9fbb6f16d01f4648c6523b22421925ddc2730a6a3ebe8ab6e64a8e50e9c9"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/background/00030.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/background/00030.png",
+    "bytes": 473,
+    "sha256": "c13e246d2444d11e0b79f6355ee4ae936698a8e11338a11ea652aadb0bf7b13d"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/background/00026.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/background/00026.png",
+    "bytes": 2518,
+    "sha256": "3c1c6ce4a2d5e1078f688533a32cf6320948c830edee80f2a3022865f9894581"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/background/00027.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/background/00027.png",
+    "bytes": 454,
+    "sha256": "118c3dea6a5de45d651b489ced55a45f508f74679e81ecc7b1f308598fecd95e"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/background/00023.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/background/00023.png",
+    "bytes": 395,
+    "sha256": "b79c2a514b6e40100f382b72f1e3a3aa8b0a2d4f8d7b7c7cf25e03d75ccbeb69"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/background/00022.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/background/00022.png",
+    "bytes": 319,
+    "sha256": "8670fb7749fa9723593891456d65ebfe3b4e4e44abd638823f5153e961740f71"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/background/00008.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/background/00008.png",
+    "bytes": 538,
+    "sha256": "c6ad62965efde4f5c2ba40c7b059105f39fcc1d9d816d5fd151e9e8e04f5e382"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/background/00020.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/background/00020.png",
+    "bytes": 320,
+    "sha256": "e2cec2a77c4f65c51c14768102af4be0bdfc1486fa387dc8d11831ecbc58e2e4"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/background/00021.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/background/00021.png",
+    "bytes": 325,
+    "sha256": "616d954a64b98d73f647164c4d7a75a7ebf9975f0ef9530736117b63251067c8"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/background/00009.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/background/00009.png",
+    "bytes": 1021,
+    "sha256": "cf9f1d7e9c79f9bcc69618950c699301e7dfbb67d598265e1c9fdb9a446aaacf"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/background/00010.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/background/00010.png",
+    "bytes": 500,
+    "sha256": "4a55c2ccda8386613adad886f9c5ec590d595f80619b5f9eea97becd113659f1"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/background/00004.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/background/00004.png",
+    "bytes": 496,
+    "sha256": "441e28c0b79629a553518a977aa6adb728530c7e5d9eda8577e3ad45e21e5c30"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/background/00005.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/background/00005.png",
+    "bytes": 628,
+    "sha256": "16ed07f28e56ccaef1bab1d9a9b3329ea0c7172404b47addc41d81c5aee7e2e2"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/background/00011.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/background/00011.png",
+    "bytes": 477,
+    "sha256": "4050d7713614f64db6f7a7b8ffd5d8b217bc6ed504c3f21f25d7d4b12dc2cc15"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/background/00007.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/background/00007.png",
+    "bytes": 318,
+    "sha256": "bba6652990f31e76879282cd9d3d1cb5ce8f4804fef208ee8a8c5591c6de6da2"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/background/00013.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/background/00013.png",
+    "bytes": 218,
+    "sha256": "571ba540c214c3199b86b5314365dd70f0c69ee142146c4e3623b9051126c270"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/background/00012.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/background/00012.png",
+    "bytes": 271,
+    "sha256": "e0edf2098f0bd811409c38e686b076d024c19c34a402acd30c9e7dcee2d5413a"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/background/00006.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/background/00006.png",
+    "bytes": 206,
+    "sha256": "7abcd11bb1985c74f0f34bc0a37eb583fab157dc2a89119a83506183fdea95ee"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/background/00002.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/background/00002.png",
+    "bytes": 593,
+    "sha256": "f88d5193057ea4f3f876f8343e33c588e300b49c2a776802bf83e3ba20dab4ad"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/background/00016.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/background/00016.png",
+    "bytes": 318,
+    "sha256": "ffcf9266146864b3546ae517e40415484a0088f58bb3e97cad9bd85551ad77db"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/background/00017.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/background/00017.png",
+    "bytes": 1388,
+    "sha256": "806b25f8886839bf8bd17c8442ba58166f159f1bd46e127c7c81bc1ffda05c06"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/background/00003.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/background/00003.png",
+    "bytes": 396,
+    "sha256": "470c7194978d09700da33c8d2c31d96286b02dc61bbedf1e401e0fd733f95587"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/background/00029.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/background/00029.png",
+    "bytes": 411,
+    "sha256": "d8dafa8d3560c0dd7811203b7c49595f7bc6d205d8233f24c2a64ca1fb07b196"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/background/00015.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/background/00015.png",
+    "bytes": 417,
+    "sha256": "8ec6e597a6bcb4b058a9ab7ffe1dfca0ad3b59f0ea6e9df60036b809e418e2dc"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/background/00001.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/background/00001.png",
+    "bytes": 874,
+    "sha256": "33c4748953389c716bf618e426eb36e27dd1b1cabb2eb1da2a1864eddd90fad9"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/background/00000.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/background/00000.png",
+    "bytes": 1880,
+    "sha256": "2b419d8881fb01c91bdce789a87d14918b1c5133aec112bab0f550e60ed902ad"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/background/00014.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/background/00014.png",
+    "bytes": 382,
+    "sha256": "59cf60fa71206353e0a266ce238687d7b4b967eee8d4fa9cf7ce9fcf6e6fe929"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/background/00028.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/background/00028.png",
+    "bytes": 435,
+    "sha256": "b900b1f284eab95a40cc282f9db74ff646f0f4902f345b874ffed44c620f7857"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/left/00008.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/left/00008.png",
+    "bytes": 2186,
+    "sha256": "109f72cd6b33e78a9ffbfc4dad9b3c74c171ca5c67c5915e9ae26c13ae1ef683"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/left/00009.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/left/00009.png",
+    "bytes": 2240,
+    "sha256": "2c4e846962ce0b373994b7d959b9733c637dbbddcff5429aad077138b14b9632"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/left/00010.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/left/00010.png",
+    "bytes": 2264,
+    "sha256": "9a134ffd95075189c4db2411de2a3991674224b7230e53fb9f86d6deccfa2f83"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/left/00004.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/left/00004.png",
+    "bytes": 2122,
+    "sha256": "ed24374835935e68a004002d6e7b2b7957a07c4b91f58b2412a137f43341e6d4"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/left/00005.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/left/00005.png",
+    "bytes": 2133,
+    "sha256": "ed9e278a4c8d939f19a5bef192f42608afc6f885e0d58992e5aa63516df1fbf7"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/left/00011.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/left/00011.png",
+    "bytes": 2255,
+    "sha256": "5ac4a85eb192818ca22b89d191d46d494230d1805296751547f1b2a5b882cac0"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/left/00007.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/left/00007.png",
+    "bytes": 2169,
+    "sha256": "ea5d261242b0e0e695f9c2c3b979f4533b9f7a1c62ad4159d3716164deb6b19c"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/left/00013.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/left/00013.png",
+    "bytes": 2306,
+    "sha256": "c4788c0296b197b5b91ca9551ddb1fb94c094ccd60ed9f4d9bfda737788b5881"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/left/00012.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/left/00012.png",
+    "bytes": 2296,
+    "sha256": "1759fffa3da4154de16a592daac71f4fb9511d4e5197d4cd46f6a37f6f4c7185"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/left/00006.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/left/00006.png",
+    "bytes": 2122,
+    "sha256": "a405344d3cac36f2fbb45c91512efd3e6e39a51025256cc945a0fe83b7df76e1"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/left/00002.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/left/00002.png",
+    "bytes": 2085,
+    "sha256": "2aa471069a6a3dbf4a8884c48f02f9e29debe6fdb0098e99a6dc8fa1b62ad97f"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/left/00003.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/left/00003.png",
+    "bytes": 2088,
+    "sha256": "42e372ef53069599cece6f35773c340b759e1683a1970c7e97aa2fb4b039b443"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/left/00001.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/left/00001.png",
+    "bytes": 2156,
+    "sha256": "a11c96f4f7cd38ee80d74f47f7fe677d46b406cc387392a51f4e95aaf9cadefb"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/left/00000.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/left/00000.png",
+    "bytes": 2133,
+    "sha256": "002900d1ac57593c52963fee2f821be466b04c169836f26982b7480422f03c79"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/left/00014.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/left/00014.png",
+    "bytes": 2333,
+    "sha256": "3fe3a54ad603f6e2d7854a7852b6486c04f0c034979f72fe2d8200d6e0c87205"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/stop/00025.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/stop/00025.png",
+    "bytes": 2531,
+    "sha256": "f59d2591ddd0bcc54373c10c7d1d3a7511b98dd18406bf1a26adbc73ca80e23b"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/stop/00019.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/stop/00019.png",
+    "bytes": 1879,
+    "sha256": "57e48a56f84308639a4277ae7b611382997e07e82a7feeffb5e183846a1b70e0"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/stop/00018.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/stop/00018.png",
+    "bytes": 1824,
+    "sha256": "a124f6d7b7b77bf962a297a1a6b12cca2c5efa4b2e8ecf28ef1ea60bd0a4470e"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/stop/00024.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/stop/00024.png",
+    "bytes": 2449,
+    "sha256": "37734a10d2e0e1cc616744d713737aa60a7f932fac255a92bf03c144505fbc54"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/stop/00030.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/stop/00030.png",
+    "bytes": 3425,
+    "sha256": "208bb8405b9b75a761511b526b20e0c63318b7050b07370cfa8de9d05aec1675"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/stop/00026.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/stop/00026.png",
+    "bytes": 2672,
+    "sha256": "7ff55bafe9c20ef3bb0d40f0137361cfc9ea9947344d68e1ab1d05526ff2322e"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/stop/00027.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/stop/00027.png",
+    "bytes": 2853,
+    "sha256": "c108c3d76c20a5d68c6c73540c008688538be12729adc2cdd08b93bf846d66fe"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/stop/00023.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/stop/00023.png",
+    "bytes": 2332,
+    "sha256": "30a4e9b048d0f924166ff6c123f028d6e7a81ff599f45cc8f1e4b6579da5e2fb"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/stop/00022.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/stop/00022.png",
+    "bytes": 2327,
+    "sha256": "7fe563a77c7d08040ae6d1da03f3848f42030872319a33412daaad51de5597fd"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/stop/00008.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/stop/00008.png",
+    "bytes": 1614,
+    "sha256": "3d0e244397415916f723f44eb28591c7c41cd14ce273028816756ac7a45b4a26"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/stop/00020.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/stop/00020.png",
+    "bytes": 2013,
+    "sha256": "330efba162dd0b37be82548f0721eb7d4aa4822ac02fd4964959038af31b541e"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/stop/00021.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/stop/00021.png",
+    "bytes": 2065,
+    "sha256": "9bd76da84c3ec9a4f0a9de6c4772fec56afdd6f3b024a7eb815624c5b857c337"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/stop/00009.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/stop/00009.png",
+    "bytes": 1528,
+    "sha256": "b67aae2ca956ce3f0c664fe3ba269a1e988848416adc2c46bfab2492d7d09961"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/stop/00010.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/stop/00010.png",
+    "bytes": 1578,
+    "sha256": "781ec9ec77985710a177b58378d91f160f60ec475e807d40b087d22a07b799d3"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/stop/00004.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/stop/00004.png",
+    "bytes": 1576,
+    "sha256": "992e2a9c00cd4b1fab49dbdad467cd763e0b3b33fc06171ac98703ae9b0e1251"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/stop/00005.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/stop/00005.png",
+    "bytes": 1498,
+    "sha256": "741e86814745fb07c9d79130d9f166c469d237dcd5e573305afbae65cf5d0fba"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/stop/00011.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/stop/00011.png",
+    "bytes": 1614,
+    "sha256": "bfc823d30659df061461cbe5422777f0d7a06a13f39d5467a62c11ec3f5c0faa"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/stop/00007.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/stop/00007.png",
+    "bytes": 1586,
+    "sha256": "e68c411425069dc3d395e2082f8257e321992e1ca2897a76ba64419d1cfde962"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/stop/00013.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/stop/00013.png",
+    "bytes": 1654,
+    "sha256": "8044dbab2653532c0432cdedb78c856b87319bdebd64a425d839a3d788faec66"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/stop/00012.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/stop/00012.png",
+    "bytes": 1650,
+    "sha256": "0d1276f8244ec214af26f6bf288c325888ac81269e5a8b624798e8760103e733"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/stop/00006.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/stop/00006.png",
+    "bytes": 1549,
+    "sha256": "54786f9a396a413e1a83a75aa146182076cd6367fce8b26935b96ae0d0377eb1"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/stop/00002.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/stop/00002.png",
+    "bytes": 1520,
+    "sha256": "50a90510de05131b632fddc4cf1703de1aa58bdaaf243fb0a7da6d65f486fa54"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/stop/00016.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/stop/00016.png",
+    "bytes": 1771,
+    "sha256": "97e152da046fbdd07208f2b50a571007ec889b593ca612b12ae972a49d56f00a"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/stop/00017.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/stop/00017.png",
+    "bytes": 1793,
+    "sha256": "4de76359e1fadd8c459f8d041f103b31f6f73777cce374161278fa9838f01df2"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/stop/00003.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/stop/00003.png",
+    "bytes": 1519,
+    "sha256": "51ae3aca53914b9974057fd328e8b5cef96c927a0d96d51bf45639ac560ca847"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/stop/00029.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/stop/00029.png",
+    "bytes": 3317,
+    "sha256": "a136e977ec0e89c19df45261d65e5214242b42482b2b09ae749f3610dbb9c505"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/stop/00015.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/stop/00015.png",
+    "bytes": 1766,
+    "sha256": "d07217e58df7d9cfde8866be8de6f0bb23496eb3388ba1071eb1d4f9b3eadd78"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/stop/00001.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/stop/00001.png",
+    "bytes": 1504,
+    "sha256": "d726d3712bc77c2654f1300217c382a87be71c82f462c3e3074e8b347751bc48"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/stop/00000.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/stop/00000.png",
+    "bytes": 1503,
+    "sha256": "6283e5a7b66d9949313a645503c10d673d9612d39d6fbb7ee4ccea2926cb2db4"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/stop/00014.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/stop/00014.png",
+    "bytes": 1690,
+    "sha256": "3c5fbbd384b1e064fda6da85c7dc0ce7433bdd153e3898e02013b02d2471728a"
+  },
+  {
+    "path": "controllers/vision_controller/sign_dataset/20261208_175755/stop/00028.png",
+    "source": "controllers/vision_controller/sign_dataset/20261208_175755/stop/00028.png",
+    "bytes": 3012,
+    "sha256": "d7c70d144fa757ae5cbffc28e4b926b69524e253caec1e5d460c4308ff66e217"
+  },
+  {
+    "path": "worlds/textures/stop.png",
+    "source": "worlds/textures/stop.png",
+    "bytes": 8265,
+    "sha256": "eb03183e29dd40fd1e0fc4178e2e29bb02f90ada4afe53d00805303fa980b9b7"
+  },
+  {
+    "path": "worlds/textures/left.png",
+    "source": "worlds/textures/left.png",
+    "bytes": 2404,
+    "sha256": "cff8ab3db610a4a66b821913722be6cf1bb2a7d941d54d036a9d0bc40e71fd47"
+  },
+  {
+    "path": "worlds/textures/right.png",
+    "source": "worlds/textures/right.png",
+    "bytes": 2409,
+    "sha256": "17f885edf1898e764cfc2b14331cd97adfd05576fb4ac80f8237f96c8eba2885"
+  }
+]

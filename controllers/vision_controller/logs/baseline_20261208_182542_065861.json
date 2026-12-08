@@ -1,0 +1,26 @@
+{
+  "preset": "baseline",
+  "gains": {
+    "kp": 1.0,
+    "ki": 0.0,
+    "kd": 0.0
+  },
+  "base_speed_rad_s": 1.5,
+  "planned_duration_s": 180.0,
+  "elapsed_s": 180.0,
+  "sampling_interval_s": 0.032,
+  "stop_reason": "time_limit",
+  "reached_time_limit": true,
+  "lap_completed": null,
+  "lap_note": "Observe manually; no lap detector is implemented.",
+  "samples": 5625,
+  "line_missing_samples": 0,
+  "csv_file": "baseline_20261208_182542_065861.csv",
+  "speed_note": "Estimated from commands, not measured displacement.",
+  "error_note": "Image centroid error; metrics use line-found samples.",
+  "mean_error_px": -11.517301429265821,
+  "mean_absolute_error_px": 11.517301429265821,
+  "error_variance_px2": 0.9074698815272396,
+  "error_rmse_px": 11.55663022226184,
+  "mean_estimated_forward_speed_m_s": 0.030000000000000006
+}

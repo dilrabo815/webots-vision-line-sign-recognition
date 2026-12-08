@@ -1,0 +1,110 @@
+{
+  "baseline_20261208_182542_065861": {
+    "samples": 5625,
+    "line_missing_samples": 0,
+    "mean_error_px": -11.517301429265821,
+    "mean_absolute_error_px": 11.517301429265821,
+    "error_variance_px2": 0.9074698815272396,
+    "error_rmse_px": 11.55663022226184,
+    "mean_estimated_forward_speed_m_s": 0.030000000000000006,
+    "elapsed_summary_s": 180.0,
+    "first_sample_s": 0.0,
+    "last_sample_s": 179.96800000000002
+  },
+  "working_pd_20261208_182857_122371": {
+    "samples": 5625,
+    "line_missing_samples": 0,
+    "mean_error_px": -5.786690675186033,
+    "mean_absolute_error_px": 5.786690675186033,
+    "error_variance_px2": 0.8396513136672286,
+    "error_rmse_px": 5.8587917085310535,
+    "mean_estimated_forward_speed_m_s": 0.030000000000000006,
+    "elapsed_summary_s": 180.0,
+    "first_sample_s": 0.0,
+    "last_sample_s": 179.968
+  },
+  "working_pd_20261208_184247_069562": {
+    "samples": 798,
+    "line_missing_samples": 0,
+    "mean_error_px": -5.8148989956337065,
+    "mean_absolute_error_px": 5.8148989956337065,
+    "error_variance_px2": 6.518884985573437,
+    "error_rmse_px": 6.350742894732499,
+    "mean_estimated_forward_speed_m_s": 0.02646616541353384,
+    "stop_hold_samples": 94,
+    "stop_hold_time_s": 3.008,
+    "elapsed_summary_s": 25.503999999999998,
+    "first_sample_s": 0.0,
+    "last_sample_s": 25.503999999999998
+  },
+  "improvement_percent": {
+    "mean_absolute_error_px": 49.75654053403627,
+    "error_variance_px2": 7.473368454485212
+  },
+  "junction_20261208_190103_602424": {
+    "selected_turn": "right",
+    "encoder_turn_deg": -89.26241711372747,
+    "approach_distance_m": 0.5991120000000001,
+    "exit_distance_m": 0.2505092000000002,
+    "events": [
+      {
+        "time_s": 1.856,
+        "state": "APPROACH"
+      },
+      {
+        "time_s": 15.872,
+        "state": "ALIGN"
+      },
+      {
+        "time_s": 22.784,
+        "state": "TURN"
+      },
+      {
+        "time_s": 25.536,
+        "state": "EXIT"
+      },
+      {
+        "time_s": 33.888,
+        "state": "DONE"
+      }
+    ],
+    "active_duration_s": 32.032,
+    "approach_exit_missing_samples": 0,
+    "total_csv_rows": 1586,
+    "rows_after_first_done": 527,
+    "matching_json_available": false
+  },
+  "junction_20261208_190303_334700": {
+    "selected_turn": "left",
+    "encoder_turn_deg": 89.26241711372747,
+    "approach_distance_m": 0.5991120000000001,
+    "exit_distance_m": 0.2505092000000002,
+    "events": [
+      {
+        "time_s": 1.472,
+        "state": "APPROACH"
+      },
+      {
+        "time_s": 15.488,
+        "state": "ALIGN"
+      },
+      {
+        "time_s": 22.400000000000002,
+        "state": "TURN"
+      },
+      {
+        "time_s": 25.152,
+        "state": "EXIT"
+      },
+      {
+        "time_s": 33.504,
+        "state": "DONE"
+      }
+    ],
+    "active_duration_s": 32.032,
+    "approach_exit_missing_samples": 0,
+    "total_csv_rows": 1142,
+    "rows_after_first_done": 95,
+    "matching_json_available": true
+  }
+}
