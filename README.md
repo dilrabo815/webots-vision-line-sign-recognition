@@ -16,6 +16,14 @@ Open [five_sign_course.wbt](worlds/five_sign_course.wbt) from disk and reset to 
 
 ## CNN dataset and evaluation
 
+### New shared training notebook
+
+Open [CNN experiments in Google Colab](https://colab.research.google.com/github/dilrabo815/webots-vision-line-sign-recognition/blob/main/scripts/cnn_signs_experiments.ipynb) and choose **Runtime → Run all**. The [notebook](scripts/cnn_signs_experiments.ipynb) downloads all input data from the fixed GitHub revision `12d220cdbabe4b6bd5689b5ce7ce0d37f9a940f5`; no uploads, Drive mounts, or machine-specific paths are required. A GPU is optional.
+
+It inspects the images, excludes ambiguous crops and duplicate pixels, splits by recording session, and compares seven equal-size training conditions: baseline, dim, bright, mixed brightness, directional mirroring, direction plus brightness, and direction plus brightness and blue-shade variation. Mirrored arrows swap left/right labels. Validation selects the candidate; the exported and reloaded model receives the final test evaluation. The output ZIP includes model/settings, predictions, evaluation, and data provenance. It does not overwrite the deployed model.
+
+The pinned data has right arrows in every split. Interval-sampled crops cannot establish three consecutive camera-frame confirmations; the notebook marks temporal and complete-course Webots tests as not evaluated. Those runs remain required before accepting the candidate. The historical results below refer to the earlier notebook/checkpoint.
+
 [Mumtoz's training notebook](scripts/cnn_signs_train.ipynb) uses the 288 original handoff images. It excludes two unreadable right-arrow crops and 11 duplicate background copies. The remaining 275 images are split by capture session into 119 training, 79 validation and 77 test crops. All 22 readable right arrows belong to one training session.
 
 The exported Keras model reproduced the notebook's 77/77 correct test predictions in the local Windows Python environment. The notebook also verified identical predicted classes after model reload. Its test set contains 31 stop, 15 left and 31 background crops. Held-out right-arrow accuracy and performance under different board colours or lighting remain unmeasured.
