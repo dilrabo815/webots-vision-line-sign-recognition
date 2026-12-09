@@ -1,0 +1,29 @@
+{
+  "preset": "working_pd",
+  "gains": {
+    "kp": 2.0,
+    "ki": 0.0,
+    "kd": 0.1
+  },
+  "base_speed_rad_s": 1.5,
+  "planned_duration_s": 180.0,
+  "elapsed_s": 13.472000000000001,
+  "sampling_interval_s": 0.032,
+  "stop_reason": "user_quit",
+  "reached_time_limit": false,
+  "lap_completed": null,
+  "lap_note": "Observe manually; no lap detector is implemented.",
+  "samples": 421,
+  "line_missing_samples": 0,
+  "accepted_test_stop_requests": 0,
+  "stop_hold_samples": 0,
+  "stop_hold_time_s": 0.0,
+  "csv_file": "working_pd_20261209_210925_112823.csv",
+  "speed_note": "Estimated from commands over the whole recording, including sign stops; not measured displacement.",
+  "error_note": "Image centroid error; metrics use FOLLOW_LINE, line-found samples only.",
+  "mean_error_px": -5.782054780180995,
+  "mean_absolute_error_px": 5.782054780180995,
+  "error_variance_px2": 0.08667355424777765,
+  "error_rmse_px": 5.78954497652982,
+  "mean_estimated_forward_speed_m_s": 0.030000000000000006
+}

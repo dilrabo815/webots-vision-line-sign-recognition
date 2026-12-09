@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="760" viewBox="0 0 820 760">
+<rect width="820" height="760" fill="white"/>
+<text x="30" y="30" font-family="sans-serif" font-size="20">Closed lap · 8 turns · 16 signs · 11.8 m</text>
+<polyline points="260.0,580.0 620.0,580.0 620.0,100.0 440.0,100.0 440.0,280.0 280.0,280.0 280.0,100.0 100.0,100.0 100.0,580.0 260.0,580.0" fill="none" stroke="#222" stroke-width="6"/>
+<text x="632.0" y="570.0" font-family="sans-serif" font-size="16">1: LEFT</text>
+<text x="632.0" y="90.0" font-family="sans-serif" font-size="16">2: LEFT</text>
+<text x="452.0" y="90.0" font-family="sans-serif" font-size="16">3: LEFT</text>
+<text x="452.0" y="270.0" font-family="sans-serif" font-size="16">4: RIGHT</text>
+<text x="292.0" y="270.0" font-family="sans-serif" font-size="16">5: RIGHT</text>
+<text x="292.0" y="90.0" font-family="sans-serif" font-size="16">6: LEFT</text>
+<text x="112.0" y="90.0" font-family="sans-serif" font-size="16">7: LEFT</text>
+<text x="112.0" y="570.0" font-family="sans-serif" font-size="16">8: LEFT</text>
+<circle cx="411.2" cy="591.0" r="10" fill="#bb2222"/><text x="411.2" y="595.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">S</text>
+<circle cx="584.0" cy="569.0" r="10" fill="#1557a0"/><text x="584.0" y="573.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">L</text>
+<circle cx="631.0" cy="378.4" r="10" fill="#bb2222"/><text x="631.0" y="382.4" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">S</text>
+<circle cx="609.0" cy="136.0" r="10" fill="#1557a0"/><text x="609.0" y="140.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">L</text>
+<circle cx="544.4" cy="89.0" r="10" fill="#bb2222"/><text x="544.4" y="93.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">S</text>
+<circle cx="476.0" cy="111.0" r="10" fill="#1557a0"/><text x="476.0" y="115.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">L</text>
+<circle cx="429.0" cy="175.6" r="10" fill="#bb2222"/><text x="429.0" y="179.6" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">S</text>
+<circle cx="451.0" cy="244.0" r="10" fill="#087b43"/><text x="451.0" y="248.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">R</text>
+<circle cx="372.8" cy="269.0" r="10" fill="#bb2222"/><text x="372.8" y="273.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">S</text>
+<circle cx="316.0" cy="291.0" r="10" fill="#087b43"/><text x="316.0" y="295.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">R</text>
+<circle cx="291.0" cy="204.4" r="10" fill="#bb2222"/><text x="291.0" y="208.4" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">S</text>
+<circle cx="269.0" cy="136.0" r="10" fill="#1557a0"/><text x="269.0" y="140.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">L</text>
+<circle cx="204.4" cy="89.0" r="10" fill="#bb2222"/><text x="204.4" y="93.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">S</text>
+<circle cx="136.0" cy="111.0" r="10" fill="#1557a0"/><text x="136.0" y="115.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">L</text>
+<circle cx="89.0" cy="301.6" r="10" fill="#bb2222"/><text x="89.0" y="305.6" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">S</text>
+<circle cx="111.0" cy="544.0" r="10" fill="#1557a0"/><text x="111.0" y="548.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">L</text>
+<text x="250.0" y="615.0" font-family="sans-serif" font-size="17">START / FINISH →</text>
+<text x="30" y="720" font-family="sans-serif" font-size="14">S = stop. L/R = arrow board. Junctions also have short dead-end branches.</text>
+</svg>

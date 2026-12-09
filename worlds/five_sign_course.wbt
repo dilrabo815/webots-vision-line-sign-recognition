@@ -8,8 +8,8 @@ EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/project
 WorldInfo {
 }
 Viewpoint {
-  orientation 0.5534856119975821 0.5557552951914416 -0.6203142181010651 2.027472587358765
-  position 0.670912350599733 0.39231496491761314 4.290845812158738
+  orientation -0.5635271130775246 0.5663519239161129 0.6014006078339367 2.0542782750214217
+  position 0.00020447091787412742 1.592380758037859e-06 4.361000869115365
 }
 TexturedBackground {
 }
@@ -161,7 +161,7 @@ Solid {
   name "second_crossbar"
 }
 Solid {
-  translation -0.052 0.50 0.022
+  translation -0.052 0.5 0.022
   rotation 0 0 1 1.5708
   children [
     USE STOP_BOARD_SHAPE

@@ -1,0 +1,962 @@
+{
+  "endpoint": "done",
+  "fault_reason": null,
+  "events": [
+    {
+      "time": 0.096,
+      "sign_action": "stop",
+      "leg": 1,
+      "confidence": 0.9177256226539612
+    },
+    {
+      "time": 0.096,
+      "state": "hold",
+      "position": [
+        -0.4980800829967442,
+        -1.1999997585909994,
+        -3.835573542230325e-05
+      ]
+    },
+    {
+      "time": 3.104,
+      "completed_action": "stop",
+      "leg": 1,
+      "hold_duration_s": 3.008
+    },
+    {
+      "time": 3.104,
+      "state": "follow",
+      "position": [
+        -0.4980800127410277,
+        -1.1999996502729147,
+        -6.394115080125481e-05
+      ]
+    },
+    {
+      "time": 19.584,
+      "sign_action": "left",
+      "selected_turn": "left",
+      "leg": 1,
+      "junction": 1,
+      "confidence": 0.9253656268119812
+    },
+    {
+      "time": 57.088,
+      "state": "align",
+      "position": [
+        1.1204798090466987,
+        -1.1997145545977757,
+        -6.396056155904238e-05
+      ]
+    },
+    {
+      "time": 64.032,
+      "state": "turn",
+      "position": [
+        1.2994730634722267,
+        -1.1997591094606386,
+        -6.394042432246796e-05
+      ]
+    },
+    {
+      "time": 66.816,
+      "completed_action": "left",
+      "leg": 1,
+      "encoder_yaw_degrees": 89.26241711372747
+    },
+    {
+      "time": 66.816,
+      "state": "clear",
+      "position": [
+        1.2994601409587518,
+        -1.1997604336849563,
+        -6.395168700929106e-05
+      ]
+    },
+    {
+      "time": 68.032,
+      "state": "follow",
+      "position": [
+        1.3046514351717398,
+        -1.1646218694149488,
+        -6.395771225284688e-05
+      ]
+    },
+    {
+      "time": 69.44,
+      "sign_action": "stop",
+      "leg": 2,
+      "confidence": 0.9370684027671814
+    },
+    {
+      "time": 69.44,
+      "state": "hold",
+      "position": [
+        1.305097552627495,
+        -1.1233947813411216,
+        -6.399113990938204e-05
+      ]
+    },
+    {
+      "time": 72.44800000000001,
+      "completed_action": "stop",
+      "leg": 2,
+      "hold_duration_s": 3.0080000000000098
+    },
+    {
+      "time": 72.44800000000001,
+      "state": "follow",
+      "position": [
+        1.3050961904418723,
+        -1.1233948735398627,
+        -6.39468420344999e-05
+      ]
+    },
+    {
+      "time": 109.888,
+      "sign_action": "left",
+      "selected_turn": "left",
+      "leg": 2,
+      "junction": 2,
+      "confidence": 0.944624662399292
+    },
+    {
+      "time": 143.936,
+      "state": "align",
+      "position": [
+        1.2997548681850224,
+        1.0202246979894831,
+        -6.394165303739811e-05
+      ]
+    },
+    {
+      "time": 150.88,
+      "state": "turn",
+      "position": [
+        1.299760671185151,
+        1.199332956157597,
+        -6.394035011482273e-05
+      ]
+    },
+    {
+      "time": 153.66400000000002,
+      "completed_action": "left",
+      "leg": 2,
+      "encoder_yaw_degrees": 89.26241711372747
+    },
+    {
+      "time": 153.66400000000002,
+      "state": "clear",
+      "position": [
+        1.2997619540263308,
+        1.1993291340381846,
+        -6.395073034551682e-05
+      ]
+    },
+    {
+      "time": 154.88,
+      "state": "follow",
+      "position": [
+        1.2646273549195106,
+        1.204547197206526,
+        -6.395765646712362e-05
+      ]
+    },
+    {
+      "time": 154.976,
+      "sign_action": "stop",
+      "leg": 3,
+      "confidence": 0.9827467203140259
+    },
+    {
+      "time": 154.976,
+      "state": "hold",
+      "position": [
+        1.2627262419655136,
+        1.20481860067243,
+        -6.474330879384198e-05
+      ]
+    },
+    {
+      "time": 157.984,
+      "completed_action": "stop",
+      "leg": 3,
+      "hold_duration_s": 3.0080000000000098
+    },
+    {
+      "time": 157.984,
+      "state": "follow",
+      "position": [
+        1.2627250395738299,
+        1.2048059727486566,
+        -6.395697910865743e-05
+      ]
+    },
+    {
+      "time": 158.112,
+      "sign_action": "left",
+      "selected_turn": "left",
+      "leg": 3,
+      "junction": 3,
+      "confidence": 0.904453456401825
+    },
+    {
+      "time": 180.8,
+      "state": "align",
+      "position": [
+        0.5793226803850844,
+        1.199737131495046,
+        -6.394416978963181e-05
+      ]
+    },
+    {
+      "time": 187.71200000000002,
+      "state": "turn",
+      "position": [
+        0.4009947044068716,
+        1.1997199831920697,
+        -6.394014218733673e-05
+      ]
+    },
+    {
+      "time": 190.496,
+      "completed_action": "left",
+      "leg": 3,
+      "encoder_yaw_degrees": 89.26241711372747
+    },
+    {
+      "time": 190.496,
+      "state": "clear",
+      "position": [
+        0.4010100044376033,
+        1.199721309512118,
+        -6.395227448545947e-05
+      ]
+    },
+    {
+      "time": 191.71200000000002,
+      "state": "follow",
+      "position": [
+        0.3958498637123437,
+        1.1645781568281537,
+        -6.395774768391468e-05
+      ]
+    },
+    {
+      "time": 191.808,
+      "sign_action": "right",
+      "selected_turn": "right",
+      "leg": 4,
+      "junction": 4,
+      "confidence": 0.9992192983627319
+    },
+    {
+      "time": 191.808,
+      "sign_action": "stop",
+      "leg": 4,
+      "confidence": 0.9975201487541199
+    },
+    {
+      "time": 191.808,
+      "state": "hold",
+      "position": [
+        0.3955813860673117,
+        1.1626766533110855,
+        -6.474330722695994e-05
+      ]
+    },
+    {
+      "time": 194.816,
+      "completed_action": "stop",
+      "leg": 4,
+      "hold_duration_s": 3.0080000000000098
+    },
+    {
+      "time": 194.816,
+      "state": "follow",
+      "position": [
+        0.39559360632612717,
+        1.1626754911856512,
+        -6.395699467944167e-05
+      ]
+    },
+    {
+      "time": 217.632,
+      "state": "align",
+      "position": [
+        0.40026391055278654,
+        0.4792646881012608,
+        -6.394429635559959e-05
+      ]
+    },
+    {
+      "time": 224.544,
+      "state": "turn",
+      "position": [
+        0.40027838768041396,
+        0.30099137301148315,
+        -6.394018329793603e-05
+      ]
+    },
+    {
+      "time": 227.328,
+      "completed_action": "right",
+      "leg": 4,
+      "encoder_yaw_degrees": -89.26241711372809
+    },
+    {
+      "time": 227.328,
+      "state": "clear",
+      "position": [
+        0.400279694449671,
+        0.3010004896279873,
+        -6.395196668141333e-05
+      ]
+    },
+    {
+      "time": 228.544,
+      "state": "follow",
+      "position": [
+        0.3651430863273117,
+        0.29579597209998354,
+        -6.395772991440486e-05
+      ]
+    },
+    {
+      "time": 228.64000000000001,
+      "sign_action": "right",
+      "selected_turn": "right",
+      "leg": 5,
+      "junction": 5,
+      "confidence": 0.9997064471244812
+    },
+    {
+      "time": 228.64000000000001,
+      "sign_action": "stop",
+      "leg": 5,
+      "confidence": 0.9858767986297607
+    },
+    {
+      "time": 228.64000000000001,
+      "state": "hold",
+      "position": [
+        0.36324195058550846,
+        0.29552492214204545,
+        -6.47430184165989e-05
+      ]
+    },
+    {
+      "time": 231.648,
+      "completed_action": "stop",
+      "leg": 5,
+      "hold_duration_s": 3.0079999999999814
+    },
+    {
+      "time": 231.648,
+      "state": "follow",
+      "position": [
+        0.3632407689405634,
+        0.2955371309962393,
+        -6.395699416724375e-05
+      ]
+    },
+    {
+      "time": 251.104,
+      "state": "align",
+      "position": [
+        -0.2193757869367071,
+        0.29981959725841584,
+        -6.394489168385503e-05
+      ]
+    },
+    {
+      "time": 258.048,
+      "state": "turn",
+      "position": [
+        -0.3984906183741973,
+        0.2999204504110727,
+        -6.394033669990251e-05
+      ]
+    },
+    {
+      "time": 260.832,
+      "completed_action": "right",
+      "leg": 5,
+      "encoder_yaw_degrees": -89.26241711372685
+    },
+    {
+      "time": 260.832,
+      "state": "clear",
+      "position": [
+        -0.3984866391217212,
+        0.29991915090141585,
+        -6.395105904298017e-05
+      ]
+    },
+    {
+      "time": 262.048,
+      "state": "follow",
+      "position": [
+        -0.403626607384942,
+        0.335065259714676,
+        -6.395767310234113e-05
+      ]
+    },
+    {
+      "time": 262.144,
+      "sign_action": "left",
+      "selected_turn": "left",
+      "leg": 6,
+      "junction": 6,
+      "confidence": 0.996204674243927
+    },
+    {
+      "time": 262.144,
+      "sign_action": "stop",
+      "leg": 6,
+      "confidence": 0.9561806321144104
+    },
+    {
+      "time": 262.144,
+      "state": "hold",
+      "position": [
+        -0.40389453614488197,
+        0.33696681126223177,
+        -6.474193936215761e-05
+      ]
+    },
+    {
+      "time": 265.152,
+      "completed_action": "stop",
+      "leg": 6,
+      "hold_duration_s": 3.0079999999999814
+    },
+    {
+      "time": 265.152,
+      "state": "follow",
+      "position": [
+        -0.40388274492146914,
+        0.3369679537210577,
+        -6.395699824387341e-05
+      ]
+    },
+    {
+      "time": 287.968,
+      "state": "align",
+      "position": [
+        -0.4001519597309906,
+        1.0203946045869263,
+        -6.394428736452087e-05
+      ]
+    },
+    {
+      "time": 294.88,
+      "state": "turn",
+      "position": [
+        -0.4001156928666287,
+        1.1986550552084507,
+        -6.394016720103271e-05
+      ]
+    },
+    {
+      "time": 297.664,
+      "completed_action": "left",
+      "leg": 6,
+      "encoder_yaw_degrees": 89.26241711372936
+    },
+    {
+      "time": 297.664,
+      "state": "clear",
+      "position": [
+        -0.4001143834241554,
+        1.1986434126947454,
+        -6.395220628140422e-05
+      ]
+    },
+    {
+      "time": 298.88,
+      "state": "follow",
+      "position": [
+        -0.4352582333082265,
+        1.2037988029202054,
+        -6.395774377964195e-05
+      ]
+    },
+    {
+      "time": 298.976,
+      "sign_action": "left",
+      "selected_turn": "left",
+      "leg": 7,
+      "junction": 7,
+      "confidence": 0.9960049986839294
+    },
+    {
+      "time": 298.976,
+      "sign_action": "stop",
+      "leg": 7,
+      "confidence": 0.9938633441925049
+    },
+    {
+      "time": 298.976,
+      "state": "hold",
+      "position": [
+        -0.4371597324273239,
+        1.2040672008996585,
+        -6.474289534427052e-05
+      ]
+    },
+    {
+      "time": 301.984,
+      "completed_action": "stop",
+      "leg": 7,
+      "hold_duration_s": 3.0079999999999814
+    },
+    {
+      "time": 301.984,
+      "state": "follow",
+      "position": [
+        -0.43716088155587507,
+        1.2040552356991774,
+        -6.395699949261237e-05
+      ]
+    },
+    {
+      "time": 324.8,
+      "state": "align",
+      "position": [
+        -1.1205778360187322,
+        1.1997357316405506,
+        -6.394417221725936e-05
+      ]
+    },
+    {
+      "time": 331.712,
+      "state": "turn",
+      "position": [
+        -1.2988350746009798,
+        1.1997260015575,
+        -6.394019082912698e-05
+      ]
+    },
+    {
+      "time": 334.496,
+      "completed_action": "left",
+      "leg": 7,
+      "encoder_yaw_degrees": 89.26241711372685
+    },
+    {
+      "time": 334.496,
+      "state": "clear",
+      "position": [
+        -1.2988207425219918,
+        1.1997273328150617,
+        -6.395222922087919e-05
+      ]
+    },
+    {
+      "time": 335.712,
+      "state": "follow",
+      "position": [
+        -1.3040471994076899,
+        1.16459398142364,
+        -6.39577465418005e-05
+      ]
+    },
+    {
+      "time": 336.0,
+      "sign_action": "stop",
+      "leg": 8,
+      "confidence": 0.9936599135398865
+    },
+    {
+      "time": 336.0,
+      "state": "hold",
+      "position": [
+        -1.304833898004843,
+        1.1569534268151425,
+        -6.455522470806725e-05
+      ]
+    },
+    {
+      "time": 339.008,
+      "completed_action": "stop",
+      "leg": 8,
+      "hold_duration_s": 3.0079999999999814
+    },
+    {
+      "time": 339.008,
+      "state": "follow",
+      "position": [
+        -1.304814810489622,
+        1.1569547753991465,
+        -6.394941911986099e-05
+      ]
+    },
+    {
+      "time": 374.048,
+      "sign_action": "left",
+      "selected_turn": "left",
+      "leg": 8,
+      "junction": 8,
+      "confidence": 0.9236857295036316
+    },
+    {
+      "time": 411.616,
+      "state": "align",
+      "position": [
+        -1.2997702844542578,
+        -1.0202471940834077,
+        -6.396159899825504e-05
+      ]
+    },
+    {
+      "time": 418.56,
+      "state": "turn",
+      "position": [
+        -1.2997781755022892,
+        -1.1992943572428065,
+        -6.394038647194837e-05
+      ]
+    },
+    {
+      "time": 421.344,
+      "completed_action": "left",
+      "leg": 8,
+      "encoder_yaw_degrees": 89.26241711372809
+    },
+    {
+      "time": 421.344,
+      "state": "clear",
+      "position": [
+        -1.2997795071624378,
+        -1.199281349418529,
+        -6.395196359506097e-05
+      ]
+    },
+    {
+      "time": 422.56,
+      "state": "follow",
+      "position": [
+        -1.2646387613584897,
+        -1.2044578557725372,
+        -6.39577291346536e-05
+      ]
+    },
+    {
+      "time": 448.064,
+      "lap_completed": true,
+      "checks": {
+        "all_expected_turns": true,
+        "one_stop_each_approach": true,
+        "returned_to_start": true,
+        "returned_to_heading": true,
+        "sufficient_measured_travel": true
+      }
+    },
+    {
+      "time": 448.064,
+      "state": "done",
+      "position": [
+        -0.5005880605047622,
+        -1.199725840511545,
+        -6.394746416946845e-05
+      ]
+    }
+  ],
+  "stops_per_leg": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+  ],
+  "position": [
+    -0.5005880605047622,
+    -1.199725840511545,
+    -6.394746416946845e-05
+  ],
+  "timed_frames": 10518,
+  "median_inference_ms": 19.83174998895265,
+  "metadata": {
+    "course": "closed_lap",
+    "route_name": "Eight-junction indented closed lap",
+    "expected_turns": [
+      "left",
+      "left",
+      "left",
+      "right",
+      "right",
+      "left",
+      "left",
+      "left"
+    ],
+    "expected_stop_legs": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "one_stop_per_leg": true,
+    "leg_distances_m": [
+      1.8,
+      2.4,
+      0.9,
+      0.8999999999999999,
+      0.8,
+      0.8999999999999999,
+      0.9,
+      2.4,
+      0.8
+    ],
+    "nominal_lap_distance_m": 11.8,
+    "timestep_s": 0.032,
+    "camera_width": 320,
+    "camera_height": 240,
+    "start_simulation_time_s": 0.0,
+    "controller_sha256": "9df9886da7f5aa79b8f30165e35f1de7c1a62a893d25b529895296a5a3299e50",
+    "logger_sha256": "a32966af97597f1c24aa703f5c304fe97c31023ec7760c201da18e3f97deed75",
+    "classifier_sha256": "0d2dc4c8e9c9da26eea10d9c40050c87993105bda2251e8dce56d520e18f4193",
+    "line_controller_sha256": "2b344506ff7a686dc3ffb64acc87fe497c204c28856d32099a83e9fb0ed33eb0",
+    "model_sha256": "a92f86f6ad21f17091a49f90210787533f07908ca017573c26e3ae163d813574",
+    "settings_sha256": "22a7693519cc5bee2d73f99acd82e098d9f9cc3e85e147aae7c1a2eb90d461bd",
+    "route_sha256": "b66cd432b553517554761d9ea979f7a7f910438183ccb0ba73a7aec3b883a99c",
+    "route_helper_sha256": "e0eb116c952808879541daa957deaee80e56ada462568b62b9f2e457631e2f76",
+    "world_path": "C:/Users/user/Documents/ChatGPT/robotics/webots-vision-line-sign-recognition/worlds/closed_lap_course.wbt",
+    "world_sha256": "34e2e0eccda3cd282043f2359ea8b0afb9a319e8b51e2a2b7b48a988bff562c3"
+  },
+  "duration_s": 448.064,
+  "frames": 14002,
+  "files": {
+    "frames_csv": "C:\\Users\\user\\Documents\\ChatGPT\\robotics\\webots-vision-line-sign-recognition\\controllers\\closed_lap\\logs\\course_20261209T174355_686511Z_frames.csv",
+    "detections_csv": "C:\\Users\\user\\Documents\\ChatGPT\\robotics\\webots-vision-line-sign-recognition\\controllers\\closed_lap\\logs\\course_20261209T174355_686511Z_detections.csv"
+  },
+  "tracking": {
+    "samples": 10501,
+    "follow_frames": 10518,
+    "line_missing_follow_frames": 0,
+    "mae_px": 0.6499142938767736,
+    "rmse_px": 4.034282104873753,
+    "max_abs_error_px": 57.5,
+    "note": "Camera centroid error in pixels, not metres. Only moving FOLLOW frames; transitions, align, turns and holds excluded."
+  },
+  "speed": {
+    "distance_xy_m": 11.795095726592576,
+    "measured_duration_s": 448.064,
+    "measurement_coverage": 1.0,
+    "overall_mean_m_s": 0.026324578021426796,
+    "moving_mean_m_s": 0.02943650161653016,
+    "moving_duration_s": 400.67199999999985,
+    "max_m_s": 0.03002190513325297,
+    "invalid_position_frames": 0,
+    "moving_threshold_m_s": 0.001,
+    "state_duration_s": {
+      "idle": 0.032,
+      "follow": 336.5440000000001,
+      "hold": 24.063999999999954,
+      "align": 55.42399999999996,
+      "turn": 22.271999999999977,
+      "clear": 9.728000000000023
+    },
+    "note": "Measured planar XY displacement / simulation time; overall mean includes holds. Moving mean uses intervals above 0.001 m/s."
+  },
+  "sign_responses": {
+    "expected_count": 16,
+    "correct_completed": 16,
+    "completion_rate": 1.0,
+    "missed_or_incomplete": 0,
+    "duplicate_confirmations": 0,
+    "unexpected_confirmations": [],
+    "responses": [
+      {
+        "leg": 1,
+        "expected": "left",
+        "confirmation_count": 1,
+        "confirmed_at_s": 19.584,
+        "confidence": 0.9253656268119812,
+        "completed_at_s": 66.816,
+        "hold_duration_s": null,
+        "result": "correct"
+      },
+      {
+        "leg": 2,
+        "expected": "left",
+        "confirmation_count": 1,
+        "confirmed_at_s": 109.888,
+        "confidence": 0.944624662399292,
+        "completed_at_s": 153.66400000000002,
+        "hold_duration_s": null,
+        "result": "correct"
+      },
+      {
+        "leg": 3,
+        "expected": "left",
+        "confirmation_count": 1,
+        "confirmed_at_s": 158.112,
+        "confidence": 0.904453456401825,
+        "completed_at_s": 190.496,
+        "hold_duration_s": null,
+        "result": "correct"
+      },
+      {
+        "leg": 4,
+        "expected": "right",
+        "confirmation_count": 1,
+        "confirmed_at_s": 191.808,
+        "confidence": 0.9992192983627319,
+        "completed_at_s": 227.328,
+        "hold_duration_s": null,
+        "result": "correct"
+      },
+      {
+        "leg": 5,
+        "expected": "right",
+        "confirmation_count": 1,
+        "confirmed_at_s": 228.64000000000001,
+        "confidence": 0.9997064471244812,
+        "completed_at_s": 260.832,
+        "hold_duration_s": null,
+        "result": "correct"
+      },
+      {
+        "leg": 6,
+        "expected": "left",
+        "confirmation_count": 1,
+        "confirmed_at_s": 262.144,
+        "confidence": 0.996204674243927,
+        "completed_at_s": 297.664,
+        "hold_duration_s": null,
+        "result": "correct"
+      },
+      {
+        "leg": 7,
+        "expected": "left",
+        "confirmation_count": 1,
+        "confirmed_at_s": 298.976,
+        "confidence": 0.9960049986839294,
+        "completed_at_s": 334.496,
+        "hold_duration_s": null,
+        "result": "correct"
+      },
+      {
+        "leg": 8,
+        "expected": "left",
+        "confirmation_count": 1,
+        "confirmed_at_s": 374.048,
+        "confidence": 0.9236857295036316,
+        "completed_at_s": 421.344,
+        "hold_duration_s": null,
+        "result": "correct"
+      },
+      {
+        "leg": 1,
+        "expected": "stop",
+        "confirmation_count": 1,
+        "confirmed_at_s": 0.096,
+        "confidence": 0.9177256226539612,
+        "completed_at_s": 3.104,
+        "hold_duration_s": 3.008,
+        "result": "correct"
+      },
+      {
+        "leg": 2,
+        "expected": "stop",
+        "confirmation_count": 1,
+        "confirmed_at_s": 69.44,
+        "confidence": 0.9370684027671814,
+        "completed_at_s": 72.44800000000001,
+        "hold_duration_s": 3.0080000000000098,
+        "result": "correct"
+      },
+      {
+        "leg": 3,
+        "expected": "stop",
+        "confirmation_count": 1,
+        "confirmed_at_s": 154.976,
+        "confidence": 0.9827467203140259,
+        "completed_at_s": 157.984,
+        "hold_duration_s": 3.0080000000000098,
+        "result": "correct"
+      },
+      {
+        "leg": 4,
+        "expected": "stop",
+        "confirmation_count": 1,
+        "confirmed_at_s": 191.808,
+        "confidence": 0.9975201487541199,
+        "completed_at_s": 194.816,
+        "hold_duration_s": 3.0080000000000098,
+        "result": "correct"
+      },
+      {
+        "leg": 5,
+        "expected": "stop",
+        "confirmation_count": 1,
+        "confirmed_at_s": 228.64000000000001,
+        "confidence": 0.9858767986297607,
+        "completed_at_s": 231.648,
+        "hold_duration_s": 3.0079999999999814,
+        "result": "correct"
+      },
+      {
+        "leg": 6,
+        "expected": "stop",
+        "confirmation_count": 1,
+        "confirmed_at_s": 262.144,
+        "confidence": 0.9561806321144104,
+        "completed_at_s": 265.152,
+        "hold_duration_s": 3.0079999999999814,
+        "result": "correct"
+      },
+      {
+        "leg": 7,
+        "expected": "stop",
+        "confirmation_count": 1,
+        "confirmed_at_s": 298.976,
+        "confidence": 0.9938633441925049,
+        "completed_at_s": 301.984,
+        "hold_duration_s": 3.0079999999999814,
+        "result": "correct"
+      },
+      {
+        "leg": 8,
+        "expected": "stop",
+        "confirmation_count": 1,
+        "confirmed_at_s": 336.0,
+        "confidence": 0.9936599135398865,
+        "completed_at_s": 339.008,
+        "hold_duration_s": 3.0079999999999814,
+        "result": "correct"
+      }
+    ],
+    "note": "Course action check against configured turns and one stop per leg, not image-classification accuracy or board-position ground truth. Suppressed repeat requests are not accepted actions."
+  },
+  "lap": {
+    "completed": true,
+    "checks": {
+      "all_expected_turns": true,
+      "one_stop_each_approach": true,
+      "returned_to_start": true,
+      "returned_to_heading": true,
+      "sufficient_measured_travel": true
+    },
+    "position_error_m": 0.0006488286232674365,
+    "heading_error_deg": 0.006497189926736983,
+    "measured_distance_xy_m": 11.795095726592576,
+    "nominal_distance_m": 11.8,
+    "corners_completed": 8,
+    "final_xy_m": [
+      -0.5005880605047622,
+      -1.199725840511545
+    ],
+    "final_heading_rad": 0.00011339735634896951,
+    "verification": "Supervisor XY position and heading plus ordered CNN-selected turn/stop events; pose does not steer."
+  }
+}

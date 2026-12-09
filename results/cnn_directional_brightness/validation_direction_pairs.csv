@@ -1,0 +1,8 @@
+model,paired_accuracy,paired_correct_at_90
+baseline,0.0,0.0
+dim,0.0,0.0
+bright,0.0,0.0
+mixed_brightness,0.0,0.0
+directional,1.0,1.0
+directional_brightness,1.0,1.0
+directional_brightness_blue,1.0,1.0

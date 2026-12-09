@@ -1,5 +1,7 @@
 # Dataset review — current local captures
 
+> Historical review of the original 288-image collection. The project now has 414 images; see the [current README](../README.md) and [export evidence](../results/cnn_directional_brightness/README.md) for the present splits and exclusions.
+
 All **288 PNGs** were fully decoded. All 211 newly added images were inspected through exhaustive labeled contact sheets; the original 77 were reviewed previously and remain byte-identical. There are zero corrupt images. No original was deleted, relabeled or overwritten. Counts below are valid decoded images.
 
 | Original session | stop | left | right | background | Total |

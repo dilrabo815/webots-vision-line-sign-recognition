@@ -1,0 +1,330 @@
+{
+  "endpoint": "done",
+  "fault_reason": null,
+  "events": [
+    {
+      "time": 0.096,
+      "selected_turn": "left",
+      "junction": 1,
+      "sign_action": "left",
+      "leg": 1,
+      "confidence": 0.9981240630149841
+    },
+    {
+      "time": 0.096,
+      "sign_action": "stop",
+      "leg": 1,
+      "confidence": 0.9967023730278015
+    },
+    {
+      "time": 0.096,
+      "state": "hold",
+      "position": [
+        -0.5980800829967442,
+        2.4140900057828185e-07,
+        -3.835573542238131e-05
+      ]
+    },
+    {
+      "time": 3.104,
+      "completed_action": "stop",
+      "leg": 1,
+      "hold_duration_s": 3.008
+    },
+    {
+      "time": 3.104,
+      "state": "follow",
+      "position": [
+        -0.5980800127410273,
+        3.497270836548175e-07,
+        -6.394115080084715e-05
+      ]
+    },
+    {
+      "time": 17.088,
+      "state": "align",
+      "position": [
+        -0.17952018552739255,
+        0.00027382326435165295,
+        -6.394267185531009e-05
+      ]
+    },
+    {
+      "time": 24.032,
+      "state": "turn",
+      "position": [
+        -0.0007183348953833108,
+        0.00024173587730957026,
+        -6.39405239610518e-05
+      ]
+    },
+    {
+      "time": 26.816,
+      "completed_action": "left",
+      "leg": 1,
+      "encoder_yaw_degrees": 89.2624171137274
+    },
+    {
+      "time": 26.816,
+      "state": "clear",
+      "position": [
+        -0.0007284422561433958,
+        0.0002404310104633279,
+        -6.395128805565184e-05
+      ]
+    },
+    {
+      "time": 28.032,
+      "state": "follow",
+      "position": [
+        0.004460150396214989,
+        0.035379394317073154,
+        -6.395768903239354e-05
+      ]
+    },
+    {
+      "time": 28.128,
+      "sign_action": "stop",
+      "leg": 2,
+      "confidence": 0.9687513709068298
+    },
+    {
+      "time": 28.128,
+      "state": "hold",
+      "position": [
+        0.004730050169125835,
+        0.037280713272647516,
+        -6.474329966604624e-05
+      ]
+    },
+    {
+      "time": 31.136,
+      "completed_action": "stop",
+      "leg": 2,
+      "hold_duration_s": 3.007999999999999
+    },
+    {
+      "time": 31.136,
+      "state": "follow",
+      "position": [
+        0.004717548799721947,
+        0.03728189977252316,
+        -6.395698448835238e-05
+      ]
+    },
+    {
+      "time": 31.232,
+      "selected_turn": "right",
+      "junction": 2,
+      "sign_action": "right",
+      "leg": 2,
+      "confidence": 0.9025143384933472
+    },
+    {
+      "time": 57.28,
+      "state": "align",
+      "position": [
+        -0.0002794279301317525,
+        0.8205266002357993,
+        -6.394942483243203e-05
+      ]
+    },
+    {
+      "time": 64.19200000000001,
+      "state": "turn",
+      "position": [
+        -0.00023896855353532293,
+        0.9989610889015957,
+        -6.393998434964937e-05
+      ]
+    },
+    {
+      "time": 66.976,
+      "completed_action": "right",
+      "leg": 2,
+      "encoder_yaw_degrees": -89.26241711372747
+    },
+    {
+      "time": 66.976,
+      "state": "clear",
+      "position": [
+        -0.0002402573332109033,
+        0.99895113393348,
+        -6.395353291923506e-05
+      ]
+    },
+    {
+      "time": 68.19200000000001,
+      "state": "follow",
+      "position": [
+        0.03490075953761322,
+        1.0041257991366255,
+        -6.395782927258627e-05
+      ]
+    },
+    {
+      "time": 68.288,
+      "sign_action": "stop",
+      "leg": 3,
+      "confidence": 0.9914855360984802
+    },
+    {
+      "time": 68.288,
+      "state": "hold",
+      "position": [
+        0.03680210213023744,
+        1.0043953093961824,
+        -6.474338637980567e-05
+      ]
+    },
+    {
+      "time": 71.296,
+      "completed_action": "stop",
+      "leg": 3,
+      "hold_duration_s": 3.0080000000000098
+    },
+    {
+      "time": 71.296,
+      "state": "follow",
+      "position": [
+        0.03680326135856257,
+        1.0043833176772456,
+        -6.39570063827536e-05
+      ]
+    },
+    {
+      "time": 78.432,
+      "state": "done",
+      "position": [
+        0.24982335029323857,
+        1.00119724085933,
+        -6.394627124739483e-05
+      ]
+    }
+  ],
+  "stops_per_leg": [
+    1,
+    1,
+    1
+  ],
+  "position": [
+    0.24982335029323857,
+    1.00119724085933,
+    -6.394627124739483e-05
+  ],
+  "timed_frames": 1486,
+  "median_inference_ms": 13.710349972825497,
+  "metadata": {
+    "model_sha256": "a92f86f6ad21f17091a49f90210787533f07908ca017573c26e3ae163d813574",
+    "settings_sha256": "22a7693519cc5bee2d73f99acd82e098d9f9cc3e85e147aae7c1a2eb90d461bd",
+    "controller_sha256": "2b344506ff7a686dc3ffb64acc87fe497c204c28856d32099a83e9fb0ed33eb0",
+    "logger_sha256": "a32966af97597f1c24aa703f5c304fe97c31023ec7760c201da18e3f97deed75",
+    "world_path": "C:/Users/user/Documents/ChatGPT/robotics/webots-vision-line-sign-recognition/worlds/five_sign_course.wbt",
+    "world_sha256": "ab18c6af947b8b18fbedf3161033058f645ea818d1a2f346d2ee0b7858de41da",
+    "timestep_s": 0.032,
+    "camera_width": 320,
+    "camera_height": 240,
+    "expected_turns": [
+      "left",
+      "right"
+    ],
+    "one_stop_per_leg": true,
+    "junction_spacing_m": 1.0
+  },
+  "duration_s": 78.432,
+  "frames": 2451,
+  "files": {
+    "frames_csv": "C:\\Users\\user\\Documents\\ChatGPT\\robotics\\webots-vision-line-sign-recognition\\controllers\\autonomous\\logs\\course_20261209T170631_509929Z_frames.csv",
+    "detections_csv": "C:\\Users\\user\\Documents\\ChatGPT\\robotics\\webots-vision-line-sign-recognition\\controllers\\autonomous\\logs\\course_20261209T170631_509929Z_detections.csv"
+  },
+  "tracking": {
+    "samples": 1480,
+    "follow_frames": 1486,
+    "line_missing_follow_frames": 0,
+    "mae_px": 1.1270270270270262,
+    "rmse_px": 5.339962799748955,
+    "max_abs_error_px": 56.99999999999999,
+    "note": "Camera centroid error in pixels, not metres. Only moving FOLLOW frames; transitions, align, turns and holds excluded."
+  },
+  "speed": {
+    "distance_xy_m": 1.8492120647060446,
+    "measured_duration_s": 78.432,
+    "measurement_coverage": 1.0,
+    "overall_mean_m_s": 0.023577265206880412,
+    "moving_mean_m_s": 0.029109412940744154,
+    "moving_duration_s": 63.52,
+    "max_m_s": 0.03001805273058325,
+    "invalid_position_frames": 0,
+    "moving_threshold_m_s": 0.001,
+    "state_duration_s": {
+      "idle": 0.032,
+      "follow": 47.51999999999999,
+      "hold": 9.024000000000008,
+      "align": 13.856000000000005,
+      "turn": 5.567999999999991,
+      "clear": 2.4320000000000093
+    },
+    "note": "Measured planar XY displacement / simulation time; overall mean includes holds. Moving mean uses intervals above 0.001 m/s."
+  },
+  "sign_responses": {
+    "expected_count": 5,
+    "correct_completed": 5,
+    "completion_rate": 1.0,
+    "missed_or_incomplete": 0,
+    "duplicate_confirmations": 0,
+    "unexpected_confirmations": [],
+    "responses": [
+      {
+        "leg": 1,
+        "expected": "left",
+        "confirmation_count": 1,
+        "confirmed_at_s": 0.096,
+        "confidence": 0.9981240630149841,
+        "completed_at_s": 26.816,
+        "hold_duration_s": null,
+        "result": "correct"
+      },
+      {
+        "leg": 2,
+        "expected": "right",
+        "confirmation_count": 1,
+        "confirmed_at_s": 31.232,
+        "confidence": 0.9025143384933472,
+        "completed_at_s": 66.976,
+        "hold_duration_s": null,
+        "result": "correct"
+      },
+      {
+        "leg": 1,
+        "expected": "stop",
+        "confirmation_count": 1,
+        "confirmed_at_s": 0.096,
+        "confidence": 0.9967023730278015,
+        "completed_at_s": 3.104,
+        "hold_duration_s": 3.008,
+        "result": "correct"
+      },
+      {
+        "leg": 2,
+        "expected": "stop",
+        "confirmation_count": 1,
+        "confirmed_at_s": 28.128,
+        "confidence": 0.9687513709068298,
+        "completed_at_s": 31.136,
+        "hold_duration_s": 3.007999999999999,
+        "result": "correct"
+      },
+      {
+        "leg": 3,
+        "expected": "stop",
+        "confirmation_count": 1,
+        "confirmed_at_s": 68.288,
+        "confidence": 0.9914855360984802,
+        "completed_at_s": 71.296,
+        "hold_duration_s": 3.0080000000000098,
+        "result": "correct"
+      }
+    ],
+    "note": "Course action check against configured turns and one stop per leg, not image-classification accuracy or board-position ground truth. Suppressed repeat requests are not accepted actions."
+  }
+}

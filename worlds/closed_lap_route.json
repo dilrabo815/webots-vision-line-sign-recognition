@@ -1,0 +1,14 @@
+{
+  "name": "Eight-junction indented closed lap",
+  "start_xy_m": [-0.5, -1.2],
+  "corners_xy_m": [[1.3, -1.2], [1.3, 1.2], [0.4, 1.2], [0.4, 0.3], [-0.4, 0.3], [-0.4, 1.2], [-1.3, 1.2], [-1.3, -1.2]],
+  "expected_turns": ["left", "left", "left", "right", "right", "left", "left", "left"],
+  "finish_position_tolerance_m": 0.06,
+  "finish_heading_tolerance_deg": 8.0,
+  "timeout_s": 650.0,
+  "stop_fraction_of_leg": 0.42,
+  "arrow_distance_before_corner_m": 0.18,
+  "board_lateral_offset_m": 0.055,
+  "dead_end_extension_m": 0.22,
+  "track_width_m": 0.03
+}

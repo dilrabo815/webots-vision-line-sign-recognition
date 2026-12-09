@@ -1,0 +1,323 @@
+{
+  "selected_model": "directional_brightness",
+  "selection_split": "validation",
+  "selection_rule": "mean brightness-grid macro recall at 90%, then macro recall, then original val loss",
+  "dataset_commit": "12d220cdbabe4b6bd5689b5ce7ce0d37f9a940f5",
+  "dataset_url": "https://github.com/dilrabo815/webots-vision-line-sign-recognition.git",
+  "seed": 42,
+  "versions": {
+    "python": "3.13.18",
+    "tensorflow": "2.21.0",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "pillow": "13.0.0"
+  },
+  "session_to_split": {
+    "20261208_195014": "train",
+    "20261208_194634": "train",
+    "20261209_210923": "train",
+    "20261208_193913": "validation",
+    "20261209_210303": "validation",
+    "20261208_175755": "test",
+    "20261209_211100": "test"
+  },
+  "split_counts": {
+    "train": {
+      "stop": 31,
+      "left": 28,
+      "right": 32,
+      "background": 50
+    },
+    "validation": {
+      "stop": 30,
+      "left": 23,
+      "right": 22,
+      "background": 43
+    },
+    "test": {
+      "stop": 31,
+      "left": 15,
+      "right": 31,
+      "background": 51
+    }
+  },
+  "excluded_paths": [
+    {
+      "relative_path": "20261208_175755/background/00006.png",
+      "exclusion": "duplicate decoded pixels"
+    },
+    {
+      "relative_path": "20261208_175755/background/00007.png",
+      "exclusion": "duplicate decoded pixels"
+    },
+    {
+      "relative_path": "20261208_175755/background/00012.png",
+      "exclusion": "duplicate decoded pixels"
+    },
+    {
+      "relative_path": "20261208_175755/background/00013.png",
+      "exclusion": "duplicate decoded pixels"
+    },
+    {
+      "relative_path": "20261208_193913/background/00005.png",
+      "exclusion": "duplicate decoded pixels"
+    },
+    {
+      "relative_path": "20261208_193913/background/00006.png",
+      "exclusion": "duplicate decoded pixels"
+    },
+    {
+      "relative_path": "20261208_193913/background/00011.png",
+      "exclusion": "duplicate decoded pixels"
+    },
+    {
+      "relative_path": "20261208_193913/background/00012.png",
+      "exclusion": "duplicate decoded pixels"
+    },
+    {
+      "relative_path": "20261208_193913/right/00000.png",
+      "exclusion": "ambiguous old right crop"
+    },
+    {
+      "relative_path": "20261208_193913/right/00001.png",
+      "exclusion": "ambiguous old right crop"
+    },
+    {
+      "relative_path": "20261208_195014/background/00007.png",
+      "exclusion": "duplicate decoded pixels"
+    },
+    {
+      "relative_path": "20261208_195014/background/00008.png",
+      "exclusion": "duplicate decoded pixels"
+    },
+    {
+      "relative_path": "20261208_195014/background/00013.png",
+      "exclusion": "duplicate decoded pixels"
+    },
+    {
+      "relative_path": "20261209_210303/background/00000.png",
+      "exclusion": "duplicate decoded pixels"
+    },
+    {
+      "relative_path": "20261209_210303/background/00003.png",
+      "exclusion": "duplicate decoded pixels"
+    },
+    {
+      "relative_path": "20261209_210303/background/00014.png",
+      "exclusion": "duplicate decoded pixels"
+    },
+    {
+      "relative_path": "20261209_210303/background/00018.png",
+      "exclusion": "duplicate decoded pixels"
+    },
+    {
+      "relative_path": "20261209_210303/background/00020.png",
+      "exclusion": "duplicate decoded pixels"
+    },
+    {
+      "relative_path": "20261209_210923/background/00000.png",
+      "exclusion": "duplicate decoded pixels"
+    },
+    {
+      "relative_path": "20261209_210923/background/00003.png",
+      "exclusion": "duplicate decoded pixels"
+    },
+    {
+      "relative_path": "20261209_211100/background/00000.png",
+      "exclusion": "duplicate decoded pixels"
+    },
+    {
+      "relative_path": "20261209_211100/background/00003.png",
+      "exclusion": "duplicate decoded pixels"
+    },
+    {
+      "relative_path": "20261209_211100/background/00014.png",
+      "exclusion": "duplicate decoded pixels"
+    },
+    {
+      "relative_path": "20261209_211100/background/00018.png",
+      "exclusion": "duplicate decoded pixels"
+    },
+    {
+      "relative_path": "20261209_211100/background/00020.png",
+      "exclusion": "duplicate decoded pixels"
+    },
+    {
+      "relative_path": "20261209_211100/background/00029.png",
+      "exclusion": "duplicate decoded pixels"
+    },
+    {
+      "relative_path": "20261209_211100/background/00030.png",
+      "exclusion": "duplicate decoded pixels"
+    }
+  ],
+  "experiments": {
+    "baseline": {
+      "brightness": [
+        1.0,
+        1.0
+      ],
+      "mirror": false
+    },
+    "dim": {
+      "brightness": [
+        0.4,
+        0.8
+      ],
+      "mirror": false
+    },
+    "bright": {
+      "brightness": [
+        1.2,
+        2.0
+      ],
+      "mirror": false
+    },
+    "mixed_brightness": {
+      "brightness": [
+        0.4,
+        2.0
+      ],
+      "mirror": false
+    },
+    "directional": {
+      "brightness": [
+        1.0,
+        1.0
+      ],
+      "mirror": true
+    },
+    "directional_brightness": {
+      "brightness": [
+        0.4,
+        2.0
+      ],
+      "mirror": true
+    },
+    "directional_brightness_blue": {
+      "brightness": [
+        0.4,
+        2.0
+      ],
+      "mirror": true,
+      "blue": true
+    }
+  },
+  "brightness_factors": [
+    0.4,
+    0.7,
+    1.0,
+    1.3,
+    1.7
+  ],
+  "max_epochs": 40,
+  "batch_size": 16,
+  "model_sha256": "a92f86f6ad21f17091a49f90210787533f07908ca017573c26e3ae163d813574",
+  "reload_equivalence": true,
+  "test_correct": 128,
+  "test_total": 128,
+  "test_summary": {
+    "accuracy": 1.0,
+    "macro_recall": 1.0,
+    "macro_recall_at_90": 1.0,
+    "background_false_action_rate": 0.0
+  },
+  "test_per_class": [
+    {
+      "class": "stop",
+      "support": 31,
+      "recall_at_90": 1.0
+    },
+    {
+      "class": "left",
+      "support": 15,
+      "recall_at_90": 1.0
+    },
+    {
+      "class": "right",
+      "support": 31,
+      "recall_at_90": 1.0
+    },
+    {
+      "class": "background",
+      "support": 51,
+      "recall_at_90": 1.0
+    }
+  ],
+  "classification_report": {
+    "stop": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 31.0
+    },
+    "left": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 15.0
+    },
+    "right": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 31.0
+    },
+    "background": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 51.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 128.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 128.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      31,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      15,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      31,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      51
+    ]
+  ],
+  "temporal_validation": {
+    "status": "NOT_EVALUATED",
+    "reason": "GitHub contains interval-sampled crops, not consecutive full-frame approaches.",
+    "required_confidence": 0.9,
+    "required_consecutive_frames": 3,
+    "left": "NOT_EVALUATED",
+    "right": "NOT_EVALUATED",
+    "stop": "NOT_EVALUATED",
+    "complete_webots_course": "NOT_EVALUATED"
+  },
+  "deployment_status": "candidate_only"
+}

@@ -1,5 +1,7 @@
 # Test results and evidence
 
+> Historical recordings and packaging analysis from 8 December 2026. See the [current README](../README.md) and [validation details](VALIDATION.md) for the current CNN and measured five-sign run.
+
 These results come from existing user-run simulation recordings, recalculated during packaging on 2026-12-08. No fresh end-to-end simulation, CNN, autonomous sign-response, or lap-completion claim is made.
 
 ## P/PD comparison
