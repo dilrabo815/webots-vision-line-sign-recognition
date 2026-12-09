@@ -1,0 +1,13 @@
+{
+  "class_names": [
+    "stop",
+    "left",
+    "right",
+    "background"
+  ],
+  "image_width": 24,
+  "image_height": 24,
+  "color_order": "RGB",
+  "resize_method": "bilinear",
+  "normalization": "divide pixel values by 255.0"
+}

@@ -2,7 +2,27 @@
 
 **Team: Dilrabo and Mumtoz. Platform: e-puck, Webots R2025a.**
 
-The goal is camera-based black-line following with PID, CNN sign recognition, and autonomous Stop/Left/Right responses. The present project contains working P/PD line following, colour-assisted dataset collection, a keyboard stop/resume test, and separate encoder-guided junction tests. **CNN training and final autonomous integration are pending.**
+The e-puck follows a black line and uses a trained camera classifier to stop, resume, turn left, and turn right on a two-junction Webots course. The original loop and keyboard-selected junction trials are also available for comparison.
+
+## Run the autonomous demo
+
+Open [autonomous_course.wbt](worlds/autonomous_course.wbt) in Webots R2025a, reset to the saved pose, and press **Play**. Install the project requirements in Webots' configured Python interpreter. The [controller](controllers/autonomous/autonomous.py) loads Mumtoz's [Keras model](controllers/autonomous/model/sign_cnn.keras) and [exported settings](controllers/autonomous/model/settings.json) once at startup. Each proposed camera crop is converted to RGB, resized to 24 × 24 with bilinear interpolation, and scaled to [0, 1]. The saved class order maps each prediction to a behaviour.
+
+The camera proposes fully visible saturated regions. The CNN classifies each crop. Three consecutive predictions with confidence ≥0.90 can request an action. After a stop the robot holds for three simulated seconds. A ten-frame absence rearms an encountered class, and a two-second cooldown follows the hold. A confirmed arrow selects the next turn. Wheel encoders measure the approach, rotation and clearance before camera steering resumes. The two junction distances (0.60 m and 0.55 m) are calibrated to this world. An unknown turn at the junction or loss of the line during following stops the robot. The supervisor pose is recorded for verification and does not steer the robot.
+
+### Five-sign course
+
+Open [five_sign_course.wbt](worlds/five_sign_course.wbt) from disk and reset to the saved pose. The second stop board sits halfway along the 1 m middle leg, on the opposite side of the line from the right arrow. The deployed CNN completed the route twice in Webots. It stopped, turned left, stopped, turned right and stopped again. Each hold lasted 3.008 simulated seconds. The five-sign world requires exactly one stop per leg to report success. The [verified event log](results/five_sign_verified.json) records the turns, holds and final position.
+
+## CNN dataset and evaluation
+
+[Mumtoz's training notebook](scripts/cnn_signs_train.ipynb) uses the 288 original handoff images. It excludes two unreadable right-arrow crops and 11 duplicate background copies. The remaining 275 images are split by capture session into 119 training, 79 validation and 77 test crops. All 22 readable right arrows belong to one training session.
+
+The exported Keras model reproduced the notebook's 77/77 correct test predictions in the local Windows Python environment. The notebook also verified identical predicted classes after model reload. Its test set contains 31 stop, 15 left and 31 background crops. Held-out right-arrow accuracy and performance under different board colours or lighting remain unmeasured.
+
+### Earlier Webots run with the original notebook checkpoint
+
+On the saved autonomous course the controller confirmed right at 0.096 s, missed the stop, and took the right branch at the first junction, where the sign calls for left. It entered its fault state at 43.136 simulated seconds. In a saved starting camera frame from this course, the red stop crop scored highest as background (0.52) and the blue left-arrow crop scored highest as right (0.97). The first-run evidence points to a recognition problem on the course images. Compare these views with the notebook training crops before changing steering or turn timing.
 
 ## Setup and environment
 
@@ -19,12 +39,13 @@ Evidence: all three world headers specify R2025a; the installed app identifies R
 ## Repository structure
 
 ```text
-worlds/                  Original loop, straight test, junction world; textures/
+worlds/                  Autonomous course, original test worlds and sign textures
 controllers/
+  autonomous/            Course controller and Mumtoz's exported Keras model/settings
   vision_controller/     Active controller, collect_signs.py, logs/, sign_dataset/
   junction_controller/   Separate junction controller and logs/
 backups/vision_controller/ Original older controllers, inactive
-scripts/                 Reproducible metric/plot and dataset audit scripts
+scripts/                 Mumtoz's training notebook, metric/plot and dataset audit scripts
 results/plots/           Tracking error, metric comparison, junction progression
 results/dataset/         Exhaustive labeled contact sheets and integrity audit
 results/metrics.json     Recomputed measurements
@@ -74,7 +95,7 @@ The code uses lowercase ASCII via `cv2.waitKey(1) & 0xFF`; capital letters in wi
 
 Reset the loop, start a recording (`t`, `s`), then press `x` with the line visible. The robot holds zero wheel commands for about three simulated seconds and automatically resumes line following. Requests are suppressed during the hold and for two seconds after resumption. Space stops/saves; `q` saves/quits. This was **manually verified by the user**; the included `working_pd_20261208_184247_069562.csv` additionally records one hold of 94 × 0.032 = 3.008 simulated seconds and subsequent FOLLOW_LINE samples. This is a keyboard behaviour test, not camera/CNN sign recognition.
 
-## Dataset collection
+## Original loop dataset collection
 
 Open the loop with `vision_controller`, run simulation and focus an OpenCV window. `c` toggles capture; `s` starts motion/recording if desired. Capture itself can run while stationary. A session directory is created on every controller startup even if capture stays off. New captures go to `controllers/vision_controller/sign_dataset/YYYYMMDD_HHMMSS/{stop,left,right,background}/`.
 
@@ -112,7 +133,7 @@ The user confirmed collection worked after the fix. The latest session `20261208
 
 Open `worlds/junction_test.wbt` and keep `junction_controller`, translation `-0.6 0 0`, yaw 0. Run simulation, focus the Junction OpenCV window, select `r` or `l`, then `s`. Reset simulation between every trial (including after DONE/ABORTED/FAULT); there is no in-controller restart key. Space aborts and `q` saves/quits. Logs are created at controller startup and include IDLE and post-DONE rows.
 
-The controller uses camera PD on approach and on exit after clearing the first 0.035 m. Alignment and turning use wheel encoders and a known junction distance. APPROACH changes to ALIGN at 0.42 m; alignment reaches within 0.001 m of the known 0.6 m centre, turning stops within 0.8° of 90°, then EXIT drives approximately 0.25 m. Timeout is 60 simulated seconds. It neither detects the junction visually nor accepts CNN predictions. The loop and junction controllers remain separate; signs in a world do not trigger autonomous actions.
+The controller uses camera PD on approach and on exit after clearing the first 0.035 m. Alignment and turning use wheel encoders and a known junction distance. APPROACH changes to ALIGN at 0.42 m; alignment reaches within 0.001 m of the known 0.6 m centre, turning stops within 0.8° of 90°, then EXIT drives approximately 0.25 m. Timeout is 60 simulated seconds. It neither detects the junction visually nor accepts CNN predictions. The original loop and junction trials use keyboard commands. Open the autonomous course to run the CNN-driven behaviours.
 
 ## Results and reproduction
 
@@ -144,13 +165,13 @@ Run these in a suitable Python environment. Analysis uses the exact original fil
 - [x] Circular track, sign textures, colour-assisted capture and original recordings.
 - [x] Keyboard stop/resume manually verified, with recorded hold evidence.
 - [x] Separate keyboard-selected left/right encoder manoeuvres recorded through DONE.
-- [ ] Balance and review the expanded dataset, including two ambiguous early right crops; collect independent lighting/viewpoint conditions.
-- [ ] Train and evaluate a CNN; package class order, preprocessing and model.
-- [ ] Integrate confirmed CNN predictions with behaviour requests and encounter debouncing.
-- [ ] Combine course/controllers and implement automatic junction handling.
-- [ ] Validate full laps, autonomous sign accuracy, final report and demo.
+- [x] Exclude ambiguous crops and exact duplicates and split the original captures by session.
+- [x] Train and evaluate a four-class CNN and package the preprocessing and model.
+- [x] Load Mumtoz's model and exercise the combined controller in Webots.
+- [ ] Complete the stop/left/right course with this checkpoint.
+- [ ] Validate across additional courses and distractors, independently verify full loop laps, and prepare the final report and presentation.
 
-See [Mumtoz handoff](docs/HANDOFF_MUMTOZ.md).
+See the [original Mumtoz handoff](docs/HANDOFF_MUMTOZ.md) for the project state before CNN integration.
 
 ## Troubleshooting
 

@@ -1,3 +1,5 @@
 # Install into the Python interpreter configured in Webots; controller is bundled by Webots.
 numpy
 opencv-python
+Pillow>=9.1
+tensorflow

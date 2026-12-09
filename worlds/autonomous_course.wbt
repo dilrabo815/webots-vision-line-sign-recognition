@@ -1,0 +1,158 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/gctronic/e-puck/protos/E-puck.proto"
+
+WorldInfo {
+}
+Viewpoint {
+  orientation 0.5534856119975821 0.5557552951914416 -0.6203142181010651 2.027472587358765
+  position 0.670912350599733 0.39231496491761314 4.290845812158738
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+RectangleArena {
+  floorSize 3 3
+  floorAppearance PBRAppearance {
+    roughness 1
+    metalness 0
+  }
+}
+E-puck {
+  translation -0.6 0 0
+  supervisor TRUE
+  controller "autonomous"
+  camera_fieldOfView 1.2
+  camera_width 320
+  camera_height 240
+  camera_rotation 0 1 0 0.35
+}
+DEF BOARD_STOP Solid {
+  translation -0.41 -0.055 0.022
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "textures/stop.png"
+          ]
+        }
+        emissiveColorMap ImageTexture {
+          url [
+            "textures/stop.png"
+          ]
+        }
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.005 0.055 0.040
+      }
+    }
+  ]
+  name "stop_sign"
+}
+DEF BOARD_RIGHT Solid {
+  translation 0.055 0.40 0.022
+  rotation 0 0 1 1.5708
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "textures/right.png"
+          ]
+        }
+        emissiveColorMap ImageTexture {
+          url [
+            "textures/right.png"
+          ]
+        }
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.005 0.055 0.040
+      }
+    }
+  ]
+  name "right_sign"
+}
+DEF BOARD_LEFT Solid {
+  translation -0.18 0.055 0.022
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "textures/left.png"
+          ]
+        }
+        emissiveColorMap ImageTexture {
+          url [
+            "textures/left.png"
+          ]
+        }
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.005 0.055 0.040
+      }
+    }
+  ]
+  name "left_sign"
+}
+Solid {
+  translation -0.4 0 0.001
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Plane {
+        size 0.8 0.03
+      }
+    }
+  ]
+  name "approach_line"
+}
+Solid {
+  translation 0 0 0.001
+  rotation 0 0 1 1.5708
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Plane {
+        size 1.2 0.03
+      }
+    }
+  ]
+  name "junction_crossbar"
+}
+Solid {
+  translation 0 0.55 0.001
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Plane {
+        size 0.8 0.03
+      }
+    }
+  ]
+  name "second_crossbar"
+}
