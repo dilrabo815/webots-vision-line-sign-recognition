@@ -1,0 +1,4 @@
+frame,simulation_time_s,leg,label,confidence,qualifies_at_90,x1,y1,x2,y2
+0,0.032,1,stop,0.9940407872200012,True,168,28,190,44
+1,0.064,1,stop,0.9936485886573792,True,168,34,190,50
+2,0.096,1,stop,0.907746434211731,True,168,32,190,48

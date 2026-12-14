@@ -42,6 +42,24 @@ def close(actual, expected, description, atol=1e-8):
 def digest(path):
     return hashlib.sha256(Path(path).read_bytes()).hexdigest()
 
+def artifact_matches(path, expected):
+    """Accept exact bytes, or newline-only differences in Python source."""
+    path = Path(path)
+    raw = path.read_bytes()
+
+    if hashlib.sha256(raw).hexdigest() == expected:
+        return True
+
+    if path.suffix != ".py":
+        return False
+
+    lf = raw.replace(b"\r\n", b"\n")
+    crlf = lf.replace(b"\n", b"\r\n")
+
+    return any(
+        hashlib.sha256(candidate).hexdigest() == expected
+        for candidate in (lf, crlf)
+    )
 
 def load_json(path):
     def invalid(value):
@@ -341,7 +359,11 @@ def validate_course(summary_path, root):
         close(checked['heading_error_deg'], lap['heading_error_deg'], 'Lap heading residual')
         close(distance, lap['measured_distance_xy_m'], 'Lap measured travel')
     for key, relative in artifacts.items():
-        require(digest(root / relative) == summary['metadata'][key], f'{relative}: current artifact differs from measured run; select evidence for this version')
+        require(
+            artifact_matches(root / relative, summary["metadata"][key]),
+            f"{relative}: current artifact differs from measured run; "
+            "select evidence for this version",
+        )
     return dict(reference=summary_path.name, frames=len(frames), detections=len(detections),
                 endpoint=summary['endpoint'], mae_px=tracking['mae_px'], rmse_px=tracking['rmse_px'],
                 overall_speed_m_s=speed['overall_mean_m_s'], moving_speed_m_s=speed['moving_mean_m_s'],

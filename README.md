@@ -168,3 +168,15 @@ Our system uses known course distances to locate junctions. It recognises signs 
 We report one measured run per course. These results demonstrate completion of both routes, while repeated trials and testing under additional lighting, views, and distractors would be needed to assess broader reliability. The dataset is small, similar simulator views remain across sessions, and the test results have already been inspected.
 
 We have not assigned a licence to the project. Existing notices for Webots assets and other external material remain applicable.
+
+## 14 December update and iPhone control
+
+The current report is [Webots Research Report, 14 December](docs/Webots_Research_Report_2026-12-14.pdf). Earlier evidence and teammate content remain preserved. Presentation slides are excluded from this update at the author's request.
+
+The closed-lap world now matches the route builder's canonical clean start. Source hash validation accepts only LF/CRLF differences in Python files; other artifacts remain byte-exact. The training notebook pins TensorFlow 2.21.0. The working macOS deployment uses Python 3.12.12, TensorFlow 2.22.0 and Keras 3.15.1; [requirements-lock-macos.txt](requirements-lock-macos.txt) records deployment packages separately from training.
+
+Open [mobile_closed_lap.wbt](worlds/mobile_closed_lap.wbt) in Webots using the project's `.venv/bin/python` and normal Play. Import the current fixed app [WebotsTiltFix.aia](webots_mobile_addon/WebotsTiltFix.aia) into MIT App Inventor and use the iPhone Companion, foreground and unlocked. Connect the Mac to the iPhone Personal Hotspot and enter the Mac's current hotspot IPv4 address with HTTP port 8765; `172.20.10.2` is only an example.
+
+Manual/Calibrate saves neutral pitch/roll; pitch drives forward/reverse and roll steers, with direction reversal checkboxes. Manual commands override autonomous motion. STOP latches zero commands. The app sends updates every 250 ms, one request at a time; Python stops stale manual commands after 0.8 real seconds. AUTO ends the interrupted trial and reloads the saved clean world for a new autonomous trial. It does not resume from an arbitrary manual position. The interface exits when the autonomous run reaches done; reload for another phone demo.
+
+See the [mobile setup guide](webots_mobile_addon/START_HERE.md) and [checks and evidence notes](docs/UPDATE_CHECKS.md). The user confirmed working fixed-app controls; this is not an automated device test or a quantified mobile reliability result. Historical 9 December metrics above remain unchanged. Mobile logs include interrupted and incomplete trials, which are not successful laps.
