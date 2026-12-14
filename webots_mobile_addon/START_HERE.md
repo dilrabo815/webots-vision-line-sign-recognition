@@ -1,10 +1,10 @@
-# iPhone tilt override for your Webots project
+# tilt override for Webots project
 
-This add-on supplies an importable MIT App Inventor project, a local HTTP interface, and an installer that creates a separate Webots world/controller. It reuses the CNN and autonomous closed-course logic already in your project. It does not install Python packages or edit existing worlds/controllers.
+This add-on supplies an importable MIT App Inventor project, a local HTTP interface, and an installer that creates a separate Webots world/controller. It reuses the CNN and autonomous closed-course logic already in project. It does not install Python packages or edit existing worlds/controllers.
 
 ## What the buttons do
 
-- **Check connection:** read the Mac interface status.
+- **Check connection:** read the interface status.
 - **MANUAL / CALIBRATE:** save the phone's current pitch/roll as neutral, then take control. Hold the phone near horizontal in portrait orientation when tapping this.
 - **STOP:** request zero wheel speeds and remain stopped.
 - **AUTO - restart from start:** end this interrupted trial, reload the saved clean mobile world, and begin a new autonomous trial. It does not resume a route from an arbitrary manually chosen position.
@@ -12,10 +12,6 @@ This add-on supplies an importable MIT App Inventor project, a local HTTP interf
 Manual motion uses pitch for forward/reverse and roll for steering. There is a 6-degree dead zone. Commands are sent at most four times per second with only one request in flight. More than 0.8 seconds without a new manual command produces zero wheel speeds and does not fall back to Auto. Manual/calibration can be tapped again after reconnecting.
 
 ## 1. Put this folder in the project
-
-Unzip the downloaded archive. Put the entire **webots_mobile_addon** folder inside your existing project, beside **controllers**, **worlds** and **scripts**. For your current Mac project this should be:
-
-`/Users/dilrabo/Desktop/webots-project-final/webots_mobile_addon`
 
 Do not put it inside controllers or inside a second copy of the repository.
 
@@ -41,13 +37,9 @@ Created files:
 - `controllers/mobile_closed_lap/mobile_remote.py`
 - `worlds/mobile_closed_lap.wbt`
 
-The installer derives the new controller from your current `controllers/closed_lap/closed_lap.py` and the world from the existing route builder. It reads your current project. It refuses to overwrite an existing mobile world/controller or patch a controller whose expected code layout has changed. You run it once, not before every simulation.
+## 3. Get the Phone Companion
 
-## 3. Get the iPhone Companion
-
-On your iPhone, install **MIT App Inventor** from the App Store. Use the official iPhone Companion rather than creating an APK (an Android package).
-
-Connect the Mac to the iPhone Personal Hotspot. Keep the Companion in the foreground and the phone unlocked during the demo.
+install **MIT App Inventor** from the App Store. Use the official Companion rather than creating an APK (an Android package).
 
 Official instructions: https://appinventor.mit.edu/explore/ai2/setup-device-wifi
 
@@ -62,14 +54,14 @@ On the Mac:
 5. Designer should show an address field, Check connection, Manual, Stop, Auto, two direction reversal checkboxes, and a status label.
 6. Blocks already contain the tilt/network logic. You do not need to assemble them by hand.
 7. Choose **Connect -> AI Companion** (the menu may call it App Inventor Companion).
-8. Open the Companion on the iPhone and scan the displayed QR code or enter its six-character code.
+8. Open the Companion on the Phone and scan the displayed QR code or enter its six-character code.
 9. Allow requested local-network access and motion permissions.
 
 The supplied fixed app is preserved as received. It explicitly assigns Web1.RequestHeaders to a nested list containing Accept: application/json at initialization and before requests, fixing the earlier `cdr: pair required` error. The user confirmed import and working manual controls; this is separate from automated source checks.
 
-## 5. Find the Mac's current hotspot address
+## 5. Find the  current hotspot address
 
-In the Mac shell terminal run:
+In the shell terminal run:
 
 ```bash
 ipconfig getifaddr en0
@@ -132,23 +124,3 @@ Logs are written under `controllers/mobile_closed_lap/logs/`. On manual takeover
 
 If the autonomous lap has already reached `done`, the controller/interface exits. Reload the mobile world and press Play for another phone-control demonstration.
 
-Current automated check results and evidence limitations are recorded in [UPDATE_CHECKS.md](../docs/UPDATE_CHECKS.md). The user confirmed the fixed iPhone app and manual controls worked. No measured physical disconnect timing test is claimed. Verify wheel directions and connection-loss stopping on the actual devices before recording a demo.
-
-## 10. What to record and submit
-
-Record the iPhone and Webots together if possible. Show:
-
-1. Autonomous line following.
-2. Tap Manual, then demonstrate tilt steering and neutral stopping.
-3. Tap Stop.
-4. Demonstrate connection-loss stopping briefly.
-5. Reconnect, tap Auto, and show the clean course restarting.
-6. Record the complete autonomous lap separately or continue the recording until `done`.
-
-A Mac screen recording alone does not prove the phone was tilted; use a second device or include a phone camera view. A short phone-control clip can accompany your existing autonomous demo.
-
-Commit the new world, controller/helper, the `.aia` project, this setup guide, relevant new logs and video link after the device test passes. Keep `.venv` out of Git. Do not use historical lap metrics as measurements of a newly changed controller without a fresh run.
-
-Suggested README addition after a successful device test:
-
-> Mobile override is implemented with MIT App Inventor's iPhone Companion. Pitch/roll commands are sent over local Wi-Fi to the mobile Webots controller. Manual mode overrides autonomous wheel commands; Stop holds zero speed; missing manual commands trigger a 0.8-second watchdog stop. Auto ends the interrupted trial and restarts the saved course from its clean starting pose. See `webots_mobile_addon/START_HERE.md` for setup and `webots_mobile_addon/WebotsTiltFix.aia` for the app source.
